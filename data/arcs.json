@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Hunter Exam Arc",
+    "order": 1,
+    "episodes_2011": "1-21",
+    "chapters": "1-38",
+    "location_ids": [1, 2],
+    "main_antagonist_ids": [5, 12],
+    "summary": "Gon leaves Whale Island to take the deadly Hunter Exam, meeting Killua, Kurapika, and Leorio along the way."
+  },
+  {
+    "id": 2,
+    "name": "Zoldyck Family Arc",
+    "order": 2,
+    "episodes_2011": "22-26",
+    "chapters": "39-43",
+    "location_ids": [3],
+    "main_antagonist_ids": [12],
+    "summary": "Gon, Kurapika, and Leorio travel to Kukuroo Mountain to rescue Killua from his family of elite assassins."
+  },
+  {
+    "id": 3,
+    "name": "Heavens Arena Arc",
+    "order": 3,
+    "episodes_2011": "27-36",
+    "chapters": "44-63",
+    "location_ids": [4],
+    "main_antagonist_ids": [5],
+    "summary": "Gon and Killua climb the 251-floor fighting tower, learn the fundamentals of Nen from Wing, and prepare for Gon's rematch with Hisoka."
+  },
+  {
+    "id": 4,
+    "name": "Phantom Troupe (Yorknew City) Arc",
+    "order": 4,
+    "episodes_2011": "37-58",
+    "chapters": "64-119",
+    "location_ids": [5],
+    "main_antagonist_ids": [6, 11, 15],
+    "summary": "The four friends reunite in Yorknew City during the underground auction as Kurapika clashes with the infamous Phantom Troupe."
+  },
+  {
+    "id": 5,
+    "name": "Greed Island Arc",
+    "order": 5,
+    "episodes_2011": "59-75",
+    "chapters": "120-185",
+    "location_ids": [6],
+    "main_antagonist_ids": [16],
+    "summary": "Gon and Killua enter the real-world Nen video game created by Ging, train under Biscuit Krueger, and collect all 100 specified slot cards."
+  },
+  {
+    "id": 6,
+    "name": "Chimera Ant Arc",
+    "order": 6,
+    "episodes_2011": "76-136",
+    "chapters": "186-318",
+    "location_ids": [7, 8],
+    "main_antagonist_ids": [8, 9],
+    "summary": "A man-eating species evolves into a threat to humanity, culminating in the palace invasion and Chairman Netero's clash with the Ant King."
+  },
+  {
+    "id": 7,
+    "name": "13th Hunter Chairman Election Arc",
+    "order": 7,
+    "episodes_2011": "137-148",
+    "chapters": "319-339",
+    "location_ids": [3, 9],
+    "main_antagonist_ids": [12],
+    "summary": "The Hunter Association votes for Netero's successor while Killua races to save Gon using his sister Alluka's mysterious power."
+  },
+  {
+    "id": 8,
+    "name": "Succession Contest Arc",
+    "order": 8,
+    "episodes_2011": "Manga Only",
+    "chapters": "340-ongoing",
+    "location_ids": [10],
+    "main_antagonist_ids": [5, 6],
+    "summary": "Aboard the Black Whale voyage toward the Dark Continent, fourteen Kakin princes fight a deadly battle for the throne while Kurapika navigates the chaos."
+  }
+]

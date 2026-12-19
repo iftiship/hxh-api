@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Hunter Association",
+    "aliases": ["The Association"],
+    "type": "Organization",
+    "leader_id": 7,
+    "base": "Global / Central City",
+    "member_ids": [1, 2, 3, 4, 5, 7, 10, 12, 13, 14, 17],
+    "description": "An elite global organization that licenses Hunters to explore uncharted territories, hunt criminals, discover rare treasures, and safeguard humanity."
+  },
+  {
+    "id": 2,
+    "name": "Phantom Troupe",
+    "aliases": ["Genei Ryodan", "The Spiders"],
+    "type": "Criminal Syndicate",
+    "leader_id": 6,
+    "base": "Meteor City",
+    "member_ids": [5, 6, 11, 12, 15],
+    "description": "A notorious Class-A gang of thieves known for their 12-legged spider tattoos. Founded in Meteor City, members can be replaced by killing a current Spider."
+  },
+  {
+    "id": 3,
+    "name": "Zoldyck Family",
+    "aliases": ["The Zoldycks"],
+    "type": "Assassination Family",
+    "leader_id": 18,
+    "base": "Kukuroo Mountain",
+    "member_ids": [2, 12, 18],
+    "description": "The world's deadliest family of assassins, known for silver-haired prodigies, extreme conditioning, and immunity to poisons and electricity."
+  },
+  {
+    "id": 4,
+    "name": "Zodiacs",
+    "aliases": ["The Twelve"],
+    "type": "Executive Council",
+    "leader_id": 7,
+    "base": "Hunter Association Headquarters",
+    "member_ids": [3, 4, 13],
+    "description": "The twelve elite Hunters appointed by Chairman Netero to serve as counselors and acting executives of the Hunter Association."
+  },
+  {
+    "id": 5,
+    "name": "Chimera Ants",
+    "aliases": ["The Ants"],
+    "type": "Invasive Species",
+    "leader_id": 8,
+    "base": "NGL / East Gorteau",
+    "member_ids": [8, 9],
+    "description": "A Category B quarantine-level threat that passes traits of consumed prey to its offspring, evolving human intelligence and overwhelming Nen."
+  },
+  {
+    "id": 6,
+    "name": "Nostrade Family",
+    "aliases": ["Neon's Guard"],
+    "type": "Mafia Family",
+    "leader_id": 3,
+    "base": "Yorknew City",
+    "member_ids": [3],
+    "description": "A formerly mid-tier Mafia family propelled to prominence by Neon Nostrade's fortune-telling Nen ability, later headed by Kurapika."
+  }
+]

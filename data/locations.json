@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Whale Island",
+    "region": "Azian Continent",
+    "arc_ids": [1],
+    "description": "A small, peaceful fishing island where Gon Freecss grew up under the care of Aunt Mito."
+  },
+  {
+    "id": 2,
+    "name": "Zaban City / Trick Tower",
+    "region": "Unknown",
+    "arc_ids": [1],
+    "description": "Key stops during the 287th Hunter Exam, including the labyrinthine Trick Tower and Zevil Island."
+  },
+  {
+    "id": 3,
+    "name": "Kukuroo Mountain",
+    "region": "Dentora Region, Republic of Padokea",
+    "arc_ids": [2, 7],
+    "description": "A dormant volcano and private estate home to the infamous Zoldyck Family of assassins, guarded by the Testing Gate."
+  },
+  {
+    "id": 4,
+    "name": "Heavens Arena",
+    "region": "Unknown",
+    "arc_ids": [3],
+    "description": "A colossal 251-floor fighting tower where martial artists and Nen users battle for fame, fortune, and Floor Master status."
+  },
+  {
+    "id": 5,
+    "name": "Yorknew City",
+    "region": "United States of Saherta",
+    "arc_ids": [4],
+    "description": "A massive metropolis famous for its annual Southernpiece Auction and shadowy Mafia underworld."
+  },
+  {
+    "id": 6,
+    "name": "Greed Island",
+    "region": "Southern Waters (Real World Island)",
+    "arc_ids": [5],
+    "description": "A Nen-powered real-world video game co-created by Ging Freecss and Razor where players collect 100 specified slot cards."
+  },
+  {
+    "id": 7,
+    "name": "NGL Autonomous Region",
+    "region": "Mitene Union",
+    "arc_ids": [6],
+    "description": "A Neo-Green Life nation that banned modern technology, becoming the initial breeding ground of the Chimera Ants."
+  },
+  {
+    "id": 8,
+    "name": "East Gorteau Palace",
+    "region": "Republic of East Gorteau",
+    "arc_ids": [6],
+    "description": "The fortified royal palace commandeered by King Meruem and his three Royal Guards during the Selection."
+  },
+  {
+    "id": 9,
+    "name": "Hunter Association Headquarters",
+    "region": "Central City",
+    "arc_ids": [7],
+    "description": "The monumental glass skyscraper where the 13th Hunter Chairman Election took place."
+  },
+  {
+    "id": 10,
+    "name": "Black Whale #1",
+    "region": "Voyage to the Dark Continent",
+    "arc_ids": [8],
+    "description": "A colossal five-tier cruise vessel carrying 200,000 passengers, the Kakin royal family, the Zodiacs, and the Phantom Troupe."
+  }
+]

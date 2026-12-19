@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Gon vs Hisoka (Heavens Arena)",
+    "arc_id": 3,
+    "location_id": 4,
+    "participant_ids": [1, 5],
+    "winner": "Hisoka Morow",
+    "result": "Hisoka wins on points, but Gon lands a clean punch and returns the #44 badge.",
+    "summary": "The iconic Heavens Arena rematch where Gon proves his growth after learning Nen from Wing."
+  },
+  {
+    "id": 2,
+    "name": "Kurapika vs Uvogin",
+    "arc_id": 4,
+    "location_id": 5,
+    "participant_ids": [3, 15],
+    "winner": "Kurapika",
+    "result": "Kurapika captures Uvogin with Chain Jail and executes him via Judgment Chain after he refuses to betray the Troupe.",
+    "summary": "The brutal desert duel unveiling the lethal power of Kurapika's Scarlet Eyes and Emperor Time."
+  },
+  {
+    "id": 3,
+    "name": "Chrollo vs Silva & Zeno Zoldyck",
+    "arc_id": 4,
+    "location_id": 5,
+    "participant_ids": [6, 18],
+    "winner": "No Contest (Interrupted)",
+    "result": "Illumi eliminates the Ten Dons who hired the Zoldycks, ending the assassination contract instantly.",
+    "summary": "A dazzling high-level Nen battle inside the Yorknew auction hall showcasing Chrollo's composure against two master assassins."
+  },
+  {
+    "id": 4,
+    "name": "Gon, Killua & Hisoka vs Razor (Dodgeball)",
+    "arc_id": 5,
+    "location_id": 6,
+    "participant_ids": [1, 2, 5],
+    "winner": "Gon's Team",
+    "result": "Using Gon's Jajanken, Killua's hands, and Hisoka's Bungee Gum, the trio eliminates Razor to claim Plot of Beach (#002).",
+    "summary": "One of the most intense strategic sports-style Nen battles in anime history."
+  },
+  {
+    "id": 5,
+    "name": "Gon vs Genthru (Bomber)",
+    "arc_id": 5,
+    "location_id": 6,
+    "participant_ids": [1, 16],
+    "winner": "Gon Freecss",
+    "result": "Gon sacrifices his arms to trap Genthru inside a pit and knocks him out with a massive Rock punch.",
+    "summary": "Gon ignores Killua's safe plan to prove his resolve against the ruthless Bomber."
+  },
+  {
+    "id": 6,
+    "name": "Kite vs Neferpitou",
+    "arc_id": 6,
+    "location_id": 7,
+    "participant_ids": [14, 9],
+    "winner": "Neferpitou",
+    "result": "Neferpitou overwhelms and kills Kite after Gon and Killua flee.",
+    "summary": "The tragic turning point that reveals the terrifying strength of a Chimera Ant Royal Guard."
+  },
+  {
+    "id": 7,
+    "name": "Feitan vs Zazan",
+    "arc_id": 6,
+    "location_id": 7,
+    "participant_ids": [11],
+    "winner": "Feitan Portor",
+    "result": "After suffering a broken arm, Feitan unleashes Pain Packer: Rising Sun to incinerate Zazan.",
+    "summary": "Showcases the destructive wrath of Phantom Troupe member #2."
+  },
+  {
+    "id": 8,
+    "name": "Isaac Netero vs Meruem",
+    "arc_id": 6,
+    "location_id": 8,
+    "participant_ids": [7, 8],
+    "winner": "Meruem (Poisoned Fatally)",
+    "result": "Meruem overcomes 100-Type Guanyin through tactical brilliance, forcing Netero to detonate the Poor Man's Rose.",
+    "summary": "The legendary clash between the pinnacle of human martial arts and the absolute peak of evolution."
+  },
+  {
+    "id": 9,
+    "name": "Gon vs Neferpitou",
+    "arc_id": 6,
+    "location_id": 8,
+    "participant_ids": [1, 9],
+    "winner": "Gon Freecss",
+    "result": "Consumed by grief over Kite, Gon trades all his future potential to age into his peak form and annihilates Pitou.",
+    "summary": "One of the darkest, most unforgettable transformations in shonen history."
+  },
+  {
+    "id": 10,
+    "name": "Hisoka vs Chrollo (Heavens Arena)",
+    "arc_id": 8,
+    "location_id": 4,
+    "participant_ids": [5, 6],
+    "winner": "Chrollo Lucilfer",
+    "result": "Chrollo defeats and temporarily kills Hisoka using a flawless multi-ability combo, though Hisoka revives himself with post-mortem Nen.",
+    "summary": "The long-awaited Floor Master deathmatch with absolute preparation from the Spider Boss."
+  }
+]
