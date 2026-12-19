@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hunter × Hunter API — Documentation &amp; Explorer</title>
+  <meta name="description" content="A fast, free, no-auth REST API for the Hunter × Hunter universe: characters, Nen types, techniques, Hatsu abilities, Greed Island cards, affiliations, battles, locations, and arcs." />
+  <link rel="icon" type="image/svg+xml" href="/static/assets/favicon.svg?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=16" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#home" class="brand" aria-label="Hunter x Hunter API Home">
+        <span class="hxh-emblem" aria-hidden="true">
+          <span class="hxh-top">HUNTER</span>
+          <span class="hxh-mid"><span class="hxh-bar"></span><span class="hxh-x-plaque">×</span><span class="hxh-bar"></span></span>
+          <span class="hxh-bot">HUNTER</span>
+        </span>
+        <div class="brand-text">
+          <span class="brand-name">HxH <span class="brand-api">API</span></span>
+          <span class="brand-version">v1.0.0</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#documentation">Documentation</a>
+        <a href="#endpoints">Endpoints</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="/api/v1" target="_blank" rel="noopener" class="icon-btn" title="View JSON root" aria-label="View JSON root">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </a>
+        <a href="/docs" class="btn-launch">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          LAUNCH API
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-aura" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-jp">ハンター×ハンター</p>
+        <h1 class="hero-title">Hunter <span class="hero-x">×</span> Hunter <span class="accent">API</span></h1>
+        <p class="hero-subtitle">
+          Clean, relational REST data for Hunters, Nen types, Hatsu abilities,<br class="desktop-br" />
+          Greed Island cards, affiliations, battles, locations, and story arcs.
+        </p>
+
+        <div class="base-url-box license-card">
+          <img src="/static/assets/license-chip.svg" alt="" class="license-chip" width="22" height="16" />
+          <span class="base-url-label">Base URL:</span>
+          <code id="baseUrlText" class="base-url-value">/api/v1</code>
+          <button type="button" id="copyBaseUrlBtn" class="copy-btn" aria-label="Copy Base URL" title="Copy Base URL">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+
+        <ul class="feature-row">
+          <li>
+            <span class="feat-icon emerald">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </span>
+            Fast &amp; Reliable
+          </li>
+          <li>
+            <span class="feat-icon amber">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            No Auth Required
+          </li>
+          <li>
+            <span class="feat-icon crimson">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </span>
+            Complete Relational Data
+          </li>
+        </ul>
+
+        <!-- Quick Start Terminal -->
+        <div class="terminal-card">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">Quick Start</span>
+            <button type="button" id="copyQuickStartBtn" class="terminal-copy" title="Copy curl command">Copy curl</button>
+          </div>
+          <pre class="terminal-body"><code id="quickStartCode"><span class="tok-method">GET</span> /api/v1/characters/2
+
+<span class="tok-comment">// Loading live response from your API...</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Stats Band -->
+    <div class="stats-band">
+      <div class="container">
+        <div id="statsStrip" class="stats-strip" aria-label="Dataset summary"></div>
+      </div>
+    </div>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">EXPLORE LIVE DATA</p>
+          <h2>Interactive Gallery</h2>
+          <p class="section-desc">Powered live by <code>/api/v1/*</code> — search, filter, and click any card to inspect its raw JSON payload.</p>
+        </div>
+
+        <div class="tabs-wrap" id="galleryTabs" role="tablist" aria-label="Resource categories"></div>
+
+        <div class="gallery-controls">
+          <div class="search-wrap">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="search" id="gallerySearch" placeholder="Search current resource..." autocomplete="off" />
+          </div>
+          <select id="nenFilter" class="filter-select" aria-label="Filter by Nen type">
+            <option value="">All Nen Types</option>
+          </select>
+          <span id="galleryCount" class="gallery-count">0 items</span>
+        </div>
+
+        <div id="galleryGrid" class="gallery-grid" aria-live="polite"></div>
+
+        <div id="galleryPagination" class="pagination"></div>
+      </div>
+    </section>
+
+    <!-- Documentation -->
+    <section id="documentation" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">REFERENCE</p>
+          <h2>Documentation</h2>
+          <p class="section-desc">Every paginated list uses one consistent envelope: <code>{ data, meta, links }</code>. All search routes use <code>?q=</code> and all IDs are integers.</p>
+        </div>
+
+        <div class="info-cards">
+          <article class="info-card">
+            <h3>Authentication</h3>
+            <p>None required. All <code>GET</code> endpoints are public with CORS enabled.</p>
+          </article>
+          <article class="info-card">
+            <h3>Consistent Pagination</h3>
+            <p>Pass <code>?page=1&amp;per_page=12</code> (max <code>100</code>) on list routes for <code>data</code>, <code>meta</code>, and <code>links</code>.</p>
+          </article>
+          <article class="info-card">
+            <h3>Errors &amp; Docs</h3>
+            <p>Missing resources return <code>404</code> with <code>{"detail": "..."}</code>. Interactive OpenAPI lives at <a href="/docs">/docs</a>.</p>
+          </article>
+        </div>
+
+        <div id="docsAccordions" class="docs-list"></div>
+      </div>
+    </section>
+
+    <!-- Endpoints Directory -->
+    <section id="endpoints" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">COMPLETE INDEX</p>
+          <h2>All Endpoints</h2>
+          <p class="section-desc">Quickly copy any route or hit it live straight from your browser.</p>
+        </div>
+
+        <div id="endpointsTable" class="endpoints-table"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-kanji">狩</span>
+        <span>Hunter × Hunter API · Fan-made REST API. Hunter × Hunter is created by Yoshihiro Togashi.</span>
+      </div>
+      <div class="footer-links">
+        <a href="/docs">Swagger UI</a>
+        <a href="/api/v1" target="_blank" rel="noopener">JSON Root</a>
+        <a href="/health" target="_blank" rel="noopener">Health</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick-Jump Menu -->
+  <button type="button" id="fabBtn" class="fab-btn" aria-expanded="false" aria-controls="fabDrawer" aria-label="Open quick navigation menu" title="Quick jump">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+  <aside id="fabDrawer" class="fab-drawer" hidden aria-label="Section quick links">
+    <div class="fab-drawer-head">
+      <span>Quick Navigation</span>
+      <button type="button" id="fabCloseBtn" class="icon-btn-sm" aria-label="Close menu">&times;</button>
+    </div>
+    <div id="fabLinks" class="fab-links"></div>
+  </aside>
+
+  <!-- Native Modal Dialog for Live JSON Inspection -->
+  <dialog id="jsonModal" closedby="any" aria-labelledby="jsonModalTitle">
+    <div class="modal-surface">
+      <div class="modal-head">
+        <div>
+          <span id="jsonModalBadge" class="method-badge">GET</span>
+          <h3 id="jsonModalTitle">/api/v1/characters/2</h3>
+        </div>
+        <div class="modal-head-actions">
+          <button type="button" id="copyModalJsonBtn" class="btn-ghost-sm">Copy JSON</button>
+          <form method="dialog">
+            <button type="submit" class="icon-btn-sm" aria-label="Close dialog">&times;</button>
+          </form>
+        </div>
+      </div>
+      <pre class="modal-pre"><code id="jsonModalBody">{}</code></pre>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js?v=4" defer></script>
+</body>
+</html>
