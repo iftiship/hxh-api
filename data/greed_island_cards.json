@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "card_number": "000",
+    "name": "Ruler's Blessing",
+    "rank": "SS",
+    "category": "Specified Slot",
+    "effect": "A castle town where every citizen follows the holder's laws; only obtainable by beating the game's grand quiz."
+  },
+  {
+    "id": 2,
+    "card_number": "001",
+    "name": "Patch of Forest",
+    "rank": "SS",
+    "category": "Specified Slot",
+    "effect": "The entrance to the Giant's Forest, home to rare species that never attack humans."
+  },
+  {
+    "id": 3,
+    "card_number": "002",
+    "name": "Plot of Beach",
+    "rank": "SS",
+    "category": "Specified Slot",
+    "effect": "The entrance to Poseidon's Cavern, awarded by defeating Razor's dodgeball team in Soufrabi."
+  },
+  {
+    "id": 4,
+    "card_number": "017",
+    "name": "Angel's Breath",
+    "rank": "SS",
+    "category": "Specified Slot",
+    "effect": "An angel appears and completely heals any wound, illness, or missing limb with one breath. Single use."
+  },
+  {
+    "id": 5,
+    "card_number": "022",
+    "name": "Toraemon",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A cat-like creature that stores up to 200 items inside its dimensional pouch."
+  },
+  {
+    "id": 6,
+    "card_number": "025",
+    "name": "Risky Dice",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "A 20-sided die: 19 sides grant tremendous good luck, 1 side brings catastrophic misfortune."
+  },
+  {
+    "id": 7,
+    "card_number": "031",
+    "name": "Blue Planet",
+    "rank": "SS",
+    "category": "Specified Slot",
+    "effect": "A one-of-a-kind blue jewel radiating light from space; can only be found inside Greed Island."
+  },
+  {
+    "id": 8,
+    "card_number": "041",
+    "name": "Night Jade",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A cursed jewel said to be blessed by the devil, granting wealth at the cost of deadly danger."
+  },
+  {
+    "id": 9,
+    "card_number": "046",
+    "name": "Gold Dust Girl",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A girl who sheds 500 grams of pure gold dust from her body every day."
+  },
+  {
+    "id": 10,
+    "card_number": "051",
+    "name": "Sage's Aquamarine",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Allows its owner to gain lifelong loyal friends of the highest intellect."
+  },
+  {
+    "id": 11,
+    "card_number": "063",
+    "name": "Doyen's Growth Pills",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Rapidly enhances physical growth, strength, and stamina."
+  },
+  {
+    "id": 12,
+    "card_number": "069",
+    "name": "Paladin's Necklace",
+    "rank": "D",
+    "category": "Specified Slot",
+    "effect": "Dispels any curse placed upon the wearer and undoes curses on touched cards."
+  },
+  {
+    "id": 13,
+    "card_number": "075",
+    "name": "Wild Luck Alexandrite",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Grants extreme once-in-a-lifetime experiences, both lucky and unlucky."
+  },
+  {
+    "id": 14,
+    "card_number": "081",
+    "name": "Pregnancy Stones",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Carrying a 3-pound stone for one month guarantees the birth of a healthy child regardless of gender."
+  },
+  {
+    "id": 15,
+    "card_number": "084",
+    "name": "Witch's Rejuvenation Potion",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Each pill makes the consumer physically younger by one full year."
+  },
+  {
+    "id": 16,
+    "card_number": "099",
+    "name": "Maiden's Diary",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "A magical diary that automatically logs personal secrets and adventures."
+  },
+  {
+    "id": 17,
+    "card_number": "1003",
+    "name": "Accompany",
+    "rank": "E",
+    "category": "Spell",
+    "effect": "Teleports the caster and everyone within 20 meters to any town or player previously met inside the game."
+  },
+  {
+    "id": 18,
+    "card_number": "1005",
+    "name": "Magnetic Force",
+    "rank": "D",
+    "category": "Spell",
+    "effect": "Teleports the caster alone directly to another player previously met in the game."
+  },
+  {
+    "id": 19,
+    "card_number": "1008",
+    "name": "Contact",
+    "rank": "F",
+    "category": "Spell",
+    "effect": "Allows remote voice communication with any player the caster has previously met for up to 3 minutes."
+  },
+  {
+    "id": 20,
+    "card_number": "1015",
+    "name": "Clairvoyance",
+    "rank": "E",
+    "category": "Spell",
+    "effect": "Reveals the complete contents of a target player's free-slot card page."
+  }
+]

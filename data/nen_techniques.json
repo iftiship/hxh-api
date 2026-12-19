@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "Ten",
+    "japanese_name": "纏",
+    "tier": "Basic",
+    "description": "Envelops the body in a thin shroud of aura to prevent it from leaking away and strengthen defenses."
+  },
+  {
+    "id": 2,
+    "name": "Zetsu",
+    "japanese_name": "絶",
+    "tier": "Basic",
+    "description": "Shuts off aura nodes completely to hide one's presence and relieve fatigue, leaving the body defenseless."
+  },
+  {
+    "id": 3,
+    "name": "Ren",
+    "japanese_name": "練",
+    "tier": "Basic",
+    "description": "Outputs a much larger volume of aura than Ten, dramatically raising offensive and defensive power."
+  },
+  {
+    "id": 4,
+    "name": "Hatsu",
+    "japanese_name": "発",
+    "tier": "Basic",
+    "description": "One's personal expression of Nen — the foundation for creating unique special abilities."
+  },
+  {
+    "id": 5,
+    "name": "Gyo",
+    "japanese_name": "凝",
+    "tier": "Advanced",
+    "description": "Focuses extra aura into a specific body part — commonly the eyes to detect concealed aura (In)."
+  },
+  {
+    "id": 6,
+    "name": "In",
+    "japanese_name": "隠",
+    "tier": "Advanced",
+    "description": "An advanced application of Zetsu that hides aura without stopping its flow or weakening an ability."
+  },
+  {
+    "id": 7,
+    "name": "En",
+    "japanese_name": "円",
+    "tier": "Advanced",
+    "description": "Expands aura outward in a dome to sense the shape and movement of everything inside."
+  },
+  {
+    "id": 8,
+    "name": "Shu",
+    "japanese_name": "周",
+    "tier": "Advanced",
+    "description": "Extends Ten over an object being held, reinforcing it and using it like an extension of the body."
+  },
+  {
+    "id": 9,
+    "name": "Ko",
+    "japanese_name": "硬",
+    "tier": "Advanced",
+    "description": "Concentrates 100% of one's aura into a single point, maximizing attack power while leaving the rest of the body vulnerable."
+  },
+  {
+    "id": 10,
+    "name": "Ken",
+    "japanese_name": "堅",
+    "tier": "Advanced",
+    "description": "Maintains a heightened Ren state evenly across the entire body for sustained defense during combat."
+  },
+  {
+    "id": 11,
+    "name": "Ryu",
+    "japanese_name": "流",
+    "tier": "Advanced",
+    "description": "Dynamically shifts aura percentages across the body in real time during a fight."
+  }
+]

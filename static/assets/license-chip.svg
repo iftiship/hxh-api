@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 28" fill="none">
+  <defs>
+    <linearGradient id="chipGold" x1="0" y1="0" x2="36" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3d27a"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e7b1b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="26" rx="4" fill="url(#chipGold)" stroke="#6b520f" stroke-width="1.2"/>
+  <path d="M1 10h11M1 18h11M24 10h11M24 18h11M12 1v26M24 1v26M12 14h12" stroke="#5c460c" stroke-width="1.15" stroke-opacity="0.85"/>
+</svg>

@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "name": "Enhancement",
+    "japanese_name": "強化系",
+    "color": "#10b981",
+    "description": "Strengthens the natural abilities of oneself or an object, boosting offense, defense, and healing.",
+    "personality_trait": "Simple and determined (Hisoka's Nen personality test).",
+    "water_divination": "The volume of water in the glass increases.",
+    "affinities": {
+      "enhancement": 100,
+      "transmutation": 80,
+      "emission": 80,
+      "conjuration": 60,
+      "manipulation": 60,
+      "specialization": 0
+    }
+  },
+  {
+    "id": 2,
+    "name": "Transmutation",
+    "japanese_name": "変化系",
+    "color": "#f59e0b",
+    "description": "Changes the quality and properties of one's aura to mimic real substances or phenomena.",
+    "personality_trait": "Whimsical and prone to deceit (Hisoka's Nen personality test).",
+    "water_divination": "The taste of the water changes.",
+    "affinities": {
+      "transmutation": 100,
+      "enhancement": 80,
+      "conjuration": 80,
+      "emission": 60,
+      "manipulation": 40,
+      "specialization": 0
+    }
+  },
+  {
+    "id": 3,
+    "name": "Conjuration",
+    "japanese_name": "具現化系",
+    "color": "#ef4444",
+    "description": "Materializes physical, independent objects purely out of aura.",
+    "personality_trait": "High-strung and overly serious (Hisoka's Nen personality test).",
+    "water_divination": "Impurities appear in the water.",
+    "affinities": {
+      "conjuration": 100,
+      "transmutation": 80,
+      "enhancement": 60,
+      "emission": 40,
+      "manipulation": 60,
+      "specialization": 1
+    }
+  },
+  {
+    "id": 4,
+    "name": "Emission",
+    "japanese_name": "放出系",
+    "color": "#3b82f6",
+    "description": "Detaches and projects aura away from the user's body while maintaining its shape and power.",
+    "personality_trait": "Impatient, not detail-oriented, and quick to anger (Hisoka's Nen personality test).",
+    "water_divination": "The color of the water changes.",
+    "affinities": {
+      "emission": 100,
+      "enhancement": 80,
+      "manipulation": 80,
+      "transmutation": 60,
+      "conjuration": 40,
+      "specialization": 0
+    }
+  },
+  {
+    "id": 5,
+    "name": "Manipulation",
+    "japanese_name": "操作系",
+    "color": "#8b5cf6",
+    "description": "Controls living beings or non-living objects using aura, often through a physical medium.",
+    "personality_trait": "Argumentative and logical (Hisoka's Nen personality test).",
+    "water_divination": "The leaf on the water's surface moves.",
+    "affinities": {
+      "manipulation": 100,
+      "emission": 80,
+      "enhancement": 60,
+      "conjuration": 60,
+      "transmutation": 40,
+      "specialization": 1
+    }
+  },
+  {
+    "id": 6,
+    "name": "Specialization",
+    "japanese_name": "特質系",
+    "color": "#ec4899",
+    "description": "Unique, rule-bending effects that do not fit into any of the other five Nen categories.",
+    "personality_trait": "Individualistic and charismatic (Hisoka's Nen personality test).",
+    "water_divination": "A completely unique change occurs in the water or leaf.",
+    "affinities": {
+      "specialization": 100,
+      "conjuration": 80,
+      "manipulation": 80,
+      "transmutation": 60,
+      "emission": 60,
+      "enhancement": 40
+    }
+  }
+]

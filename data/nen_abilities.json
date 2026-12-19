@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "name": "Jajanken",
+    "user_ids": [1],
+    "nen_type_ids": [1, 2, 4],
+    "restriction": "Requires charging stance and vocal chant ('First comes rock...'), leaving Gon temporarily exposed.",
+    "description": "A three-part ability based on rock-paper-scissors: Rock (enhanced Ko punch), Paper (emitted aura blast), and Scissors (transmuted aura blade)."
+  },
+  {
+    "id": 2,
+    "name": "Godspeed",
+    "user_ids": [2],
+    "nen_type_ids": [2],
+    "restriction": "Consumes stored electrical charge rapidly and requires Killua to periodically recharge with real electricity.",
+    "description": "Transmutes aura into electricity inside his body to bypass the nervous system for automatic reactions (Whirlwind) and explosive speed (Speed of Lightning)."
+  },
+  {
+    "id": 3,
+    "name": "Lightning Palm",
+    "user_ids": [2],
+    "nen_type_ids": [2],
+    "restriction": "Requires direct palm contact with the target.",
+    "description": "Shocks and paralyzes opponents by emitting transmuted electrical aura directly from his palms."
+  },
+  {
+    "id": 4,
+    "name": "Thunderbolt",
+    "user_ids": [2],
+    "nen_type_ids": [2],
+    "restriction": "Can be dodged if the target sees Killua leap above them.",
+    "description": "Fires a directed bolt of lightning from mid-air to stun and damage targets."
+  },
+  {
+    "id": 5,
+    "name": "Emperor Time",
+    "user_ids": [3],
+    "nen_type_ids": [6],
+    "restriction": "Only usable when Kurapika's eyes turn scarlet; costs 1 hour of lifespan for every second active.",
+    "description": "Temporarily grants 100% efficiency and mastery across all six Nen categories simultaneously."
+  },
+  {
+    "id": 6,
+    "name": "Chain Jail",
+    "user_ids": [3],
+    "nen_type_ids": [3],
+    "restriction": "Fatal vow: may only be used on members of the Phantom Troupe or Kurapika dies instantly.",
+    "description": "Wraps around a Spider and forces them into absolute Zetsu, rendering them unable to use Nen."
+  },
+  {
+    "id": 7,
+    "name": "Judgment Chain",
+    "user_ids": [3],
+    "nen_type_ids": [3, 4, 5],
+    "restriction": "Requires Emperor Time to maintain peak effectiveness across categories.",
+    "description": "Plants a conjured blade around a target's heart that kills them instantly if they violate a stated rule."
+  },
+  {
+    "id": 8,
+    "name": "Holy Chain",
+    "user_ids": [3],
+    "nen_type_ids": [1, 3],
+    "restriction": "Full healing speed requires Emperor Time.",
+    "description": "Cross-shaped thumb chain that rapidly regenerates severe wounds and fractured bones."
+  },
+  {
+    "id": 9,
+    "name": "Remote Punch",
+    "user_ids": [4],
+    "nen_type_ids": [4],
+    "restriction": "Requires striking a solid surface to project the punch portal.",
+    "description": "Creates a Nen portal to launch an emitted punch at a distant opponent from an unexpected angle."
+  },
+  {
+    "id": 10,
+    "name": "Bungee Gum",
+    "user_ids": [5],
+    "nen_type_ids": [2],
+    "restriction": "Limited stretching range if detached from Hisoka's body.",
+    "description": "Aura possessing the properties of both rubber and gum — versatile for grappling, slingshotting, and trapping opponents."
+  },
+  {
+    "id": 11,
+    "name": "Texture Surprise",
+    "user_ids": [5],
+    "nen_type_ids": [3],
+    "restriction": "Illusion fails upon direct physical touch revealing the real material underneath.",
+    "description": "Applies thin conjured aura to any flat surface to replicate any visual texture, text, or appearance."
+  },
+  {
+    "id": 12,
+    "name": "Skill Hunter (Bandit's Secret)",
+    "user_ids": [6],
+    "nen_type_ids": [6],
+    "restriction": "Four strict conditions must be met within one hour: witness the ability, ask about it, have the victim touch the handprint, and keep the book open.",
+    "description": "A conjured book that steals and stores other users' Nen abilities for Chrollo to wield at will."
+  },
+  {
+    "id": 13,
+    "name": "Double Face",
+    "user_ids": [6],
+    "nen_type_ids": [6],
+    "restriction": "Requires keeping track of additional rules added to Skill Hunter.",
+    "description": "A bookmark that keeps one stolen ability active while the book is closed, allowing two stolen abilities to be used at once."
+  },
+  {
+    "id": 14,
+    "name": "100-Type Guanyin Bodhisattva",
+    "user_ids": [7],
+    "nen_type_ids": [1, 3, 4, 5],
+    "restriction": "Netero must clasp his hands in prayer before each strike.",
+    "description": "Manifests a towering golden multi-armed statue that delivers supersonic palm strikes faster than thought."
+  },
+  {
+    "id": 15,
+    "name": "Aura Synthesis",
+    "user_ids": [8],
+    "nen_type_ids": [6],
+    "restriction": "Meruem must physically consume a Nen user to absorb their aura and abilities.",
+    "description": "Permanently increases Meruem's total aura reserves and integrates the Hatsu abilities of those he devours."
+  },
+  {
+    "id": 16,
+    "name": "Doctor Blythe",
+    "user_ids": [9],
+    "nen_type_ids": [6],
+    "restriction": "Immobilizes Pitou within 20 meters of the patient and disables En and combat abilities.",
+    "description": "Summons a colossal surgical puppet capable of reconstructing near-fatal injuries and corpses."
+  },
+  {
+    "id": 17,
+    "name": "Magical Esthetician (Cookie-chan)",
+    "user_ids": [10],
+    "nen_type_ids": [2, 3],
+    "restriction": "Purely restorative; cannot be used offensively.",
+    "description": "Conjures a Nen masseuse whose spa treatments compress 8 hours of sleep into 30 minutes and restore stamina."
+  },
+  {
+    "id": 18,
+    "name": "Pain Packer & Rising Sun",
+    "user_ids": [11],
+    "nen_type_ids": [2, 3],
+    "restriction": "Scales strictly with the amount of pain and damage Feitan has suffered in the current fight.",
+    "description": "Converts accumulated pain into a miniature scorching sun while conjuring heat-proof armor to protect Feitan."
+  },
+  {
+    "id": 19,
+    "name": "Needlemen",
+    "user_ids": [12],
+    "nen_type_ids": [5],
+    "restriction": "Requires piercing the target's brain with a Nen-infused needle.",
+    "description": "Turns victims into obedient puppets forced to follow Illumi's orders until their bodies collapse."
+  },
+  {
+    "id": 20,
+    "name": "Crazy Slots",
+    "user_ids": [14],
+    "nen_type_ids": [3],
+    "restriction": "Weapon is selected randomly (1-9) and cannot be dismissed until properly used.",
+    "description": "Conjures a loud-mouthed clown that rolls a random deadly weapon with a unique combat ability."
+  },
+  {
+    "id": 21,
+    "name": "Big Bang Impact",
+    "user_ids": [15],
+    "nen_type_ids": [1],
+    "restriction": "Simple wind-up straight punch.",
+    "description": "Focuses immense Enhanced aura into a single right straight punch rivaling a small missile impact."
+  },
+  {
+    "id": 22,
+    "name": "Little Flower & Countdown",
+    "user_ids": [16],
+    "nen_type_ids": [2, 3, 4],
+    "restriction": "Countdown requires touching a target while saying 'Bomber' and explaining the ability to activate.",
+    "description": "Creates point-blank palm explosions (Little Flower) and plants ticking Nen time bombs (Countdown)."
+  },
+  {
+    "id": 23,
+    "name": "Deep Purple",
+    "user_ids": [17],
+    "nen_type_ids": [2, 4, 5],
+    "restriction": "Requires Morel's signature oversized pipe to produce the aura smoke.",
+    "description": "Manipulates aura-infused smoke into clones, traps, ropes, and barriers with high tactical flexibility."
+  },
+  {
+    "id": 24,
+    "name": "Dragon Head / Energy Orbs",
+    "user_ids": [18],
+    "nen_type_ids": [2, 4],
+    "restriction": "High aura consumption requiring brief charge-up.",
+    "description": "Condenses devastating dual orbs of emitted aura capable of shattering massive structures."
+  }
+]

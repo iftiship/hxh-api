@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="hxhFire" x1="12" y1="36" x2="52" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="55%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="hxhTeal" x1="6" y1="32" x2="58" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="50%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <!-- Top upright H (2011 palette: crisp white with burgundy outline) -->
+  <path d="M16 6h9v19h14V6h9v22H16V6z" fill="#f8fafc" stroke="#7f1d1d" stroke-width="2.2" stroke-linejoin="miter"/>
+  <!-- Bottom mirrored H (2011 palette: orange-to-crimson gradient) -->
+  <path d="M16 58h9V39h14v19h9V36H16v22z" fill="url(#hxhFire)" stroke="#450a0a" stroke-width="1.6" stroke-linejoin="miter"/>
+  <!-- Central duality plaque with teal × and thin gold border -->
+  <rect x="7" y="25" width="50" height="14" rx="2" fill="#090c0b" stroke="#d4af37" stroke-width="1.6"/>
+  <path d="M25.5 27.5L38.5 36.5M38.5 27.5L25.5 36.5" stroke="url(#hxhTeal)" stroke-width="4" stroke-linecap="square"/>
+  <path d="M25.5 27.5L38.5 36.5M38.5 27.5L25.5 36.5" stroke="#d4af37" stroke-width="0.9" stroke-linecap="square" stroke-opacity="0.7"/>
+  <!-- Side accent bars echoing the official katakana plaque -->
+  <rect x="11" y="30.5" width="9" height="3" fill="#e2e8f0" opacity="0.85"/>
+  <rect x="44" y="30.5" width="9" height="3" fill="#e2e8f0" opacity="0.85"/>
+</svg>
