@@ -4,6 +4,13 @@
 
 A clean, fast, relational REST API for the **Hunter × Hunter** universe — complete with a dark interactive documentation & gallery website served directly from FastAPI.
 
+## Live Deployment
+
+- **Branded Portal (Home, Gallery, Docs, Endpoints):** https://hxh-api-6khk.onrender.com/
+- **Interactive Swagger UI:** https://hxh-api-6khk.onrender.com/docs
+- **API Base URL:** https://hxh-api-6khk.onrender.com/api/v1
+- **Health Check:** https://hxh-api-6khk.onrender.com/health
+
 ## Run Locally
 
 ```powershell
