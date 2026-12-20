@@ -15,9 +15,11 @@ A REST API for characters, Nen types, techniques, Hatsu abilities, Greed Island 
 
 ## Run Locally
 
-```powershell
-cd "c:\Users\user\Documents\Vibe coding\hxh-api"
-.\.venv\Scripts\uvicorn.exe main:app --reload
+```sh
+git clone https://github.com/iftiship/hxh-api.git
+cd hxh-api
+pip install -r requirements.txt
+uvicorn main:app --reload
 ```
 
 - **Branded Portal (Home, Gallery, Docs, Endpoints):** `http://127.0.0.1:8000/`
