@@ -24,7 +24,7 @@
     "name": "Chrollo vs Silva & Zeno Zoldyck",
     "arc_id": 4,
     "location_id": 5,
-    "participant_ids": [6, 18],
+    "participant_ids": [6, 18, 28],
     "winner": "No Contest (Interrupted)",
     "result": "Illumi eliminates the Ten Dons who hired the Zoldycks, ending the assassination contract instantly.",
     "summary": "A dazzling high-level Nen battle inside the Yorknew auction hall showcasing Chrollo's composure against two master assassins."
@@ -34,7 +34,7 @@
     "name": "Gon, Killua & Hisoka vs Razor (Dodgeball)",
     "arc_id": 5,
     "location_id": 6,
-    "participant_ids": [1, 2, 5],
+    "participant_ids": [1, 2, 5, 42],
     "winner": "Gon's Team",
     "result": "Using Gon's Jajanken, Killua's hands, and Hisoka's Bungee Gum, the trio eliminates Razor to claim Plot of Beach (#002).",
     "summary": "One of the most intense strategic sports-style Nen battles in anime history."
@@ -98,5 +98,55 @@
     "winner": "Chrollo Lucilfer",
     "result": "Chrollo defeats and temporarily kills Hisoka using a flawless multi-ability combo, though Hisoka revives himself with post-mortem Nen.",
     "summary": "The long-awaited Floor Master deathmatch with absolute preparation from the Spider Boss."
+  },
+  {
+    "id": 11,
+    "name": "Knuckle, Shoot & Meleoron vs Menthuthuyoupi",
+    "arc_id": 6,
+    "location_id": 8,
+    "participant_ids": [39, 40, 37, 34],
+    "winner": "No Contest (Standoff)",
+    "result": "Youpi reaches immense composure while Knuckle comes seconds from bankrupting him, before releasing A.P.R. to spare Morel's life.",
+    "summary": "A relentless tactical war of attrition against the physically strongest Royal Guard."
+  },
+  {
+    "id": 12,
+    "name": "Killua vs Menthuthuyoupi",
+    "arc_id": 6,
+    "location_id": 8,
+    "participant_ids": [2, 34],
+    "winner": "Killua (Hit & Run)",
+    "result": "Killua unveils Godspeed to blitz and stun Youpi repeatedly without taking a single hit before his charge runs dry.",
+    "summary": "A jaw-dropping showcase of Killua's lightning-speed reflexes neutralizing a monster."
+  },
+  {
+    "id": 13,
+    "name": "Gon vs Knuckle (NGL Token Duel)",
+    "arc_id": 6,
+    "location_id": 7,
+    "participant_ids": [1, 39],
+    "winner": "Knuckle Bine",
+    "result": "Knuckle outlasts Gon's stamina and counters Jajanken with Hakoware, claiming the palace invasion token.",
+    "summary": "A fierce mentorship sparring match that teaches Gon the true depth of Nen tactics."
+  },
+  {
+    "id": 14,
+    "name": "Netero & Zeno vs Royal Palace (Dragon Dive)",
+    "arc_id": 6,
+    "location_id": 8,
+    "participant_ids": [7, 28, 9],
+    "winner": "Invasion Team (Breach)",
+    "result": "Zeno rains Dragon Dive over East Gorteau Palace while Netero blasts Pitou away in a single instant.",
+    "summary": "One of the grandest entrances in anime history launching the Palace Invasion."
+  },
+  {
+    "id": 15,
+    "name": "Kurapika vs Pakunoda (Hostage Exchange)",
+    "arc_id": 4,
+    "location_id": 5,
+    "participant_ids": [3, 26, 6],
+    "winner": "Kurapika (Pyrrhic)",
+    "result": "Gon and Killua return safely, Chrollo is sealed in Zetsu, and Pakunoda sacrifices her life to pass her memories to the Troupe.",
+    "summary": "A deeply emotional climax ending the Yorknew City arc with unforgettable restraint."
   }
 ]

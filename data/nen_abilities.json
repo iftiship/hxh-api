@@ -190,5 +190,181 @@
     "nen_type_ids": [2, 4],
     "restriction": "High aura consumption requiring brief charge-up.",
     "description": "Condenses devastating dual orbs of emitted aura capable of shattering massive structures."
+  },
+  {
+    "id": 25,
+    "name": "Nen Stitches",
+    "user_ids": [19],
+    "nen_type_ids": [2],
+    "restriction": "Effectiveness and durability depend on the length of the thread; shorter threads are stronger.",
+    "description": "Creates nearly invisible Nen threads capable of seamlessly reattaching severed limbs, closing wounds, or tracking targets."
+  },
+  {
+    "id": 26,
+    "name": "Ripper Cyclotron",
+    "user_ids": [21],
+    "nen_type_ids": [1],
+    "restriction": "Power scales strictly with the number of full wind-up rotations Phinks makes with his arm.",
+    "description": "Channels devastating Enhanced aura into a single punch multiplied by each clockwise spin of his arm."
+  },
+  {
+    "id": 27,
+    "name": "Black Voice",
+    "user_ids": [22],
+    "nen_type_ids": [5],
+    "restriction": "Limited to two antennae; stops working if the target is already manipulated by another Nen user.",
+    "description": "Sticks an antenna into a target to control them via Shalnark's bat-shaped mobile phone — or triggers Autopilot on himself."
+  },
+  {
+    "id": 28,
+    "name": "Double Machine Gun",
+    "user_ids": [23],
+    "nen_type_ids": [4],
+    "restriction": "Modified his own fingers to serve as the gun barrels, strengthening the emitted bullets.",
+    "description": "Rapid-fires high-powered Nen bullets from all ten fingertips with lethal range and stopping power."
+  },
+  {
+    "id": 29,
+    "name": "Blinky",
+    "user_ids": [24],
+    "nen_type_ids": [3],
+    "restriction": "Cannot inhale living beings or anything Shizuku considers alive, nor items made of Nen.",
+    "description": "Conjures a quirky vacuum cleaner with bottomless suction that can inhale anything inanimate — including poison and blood."
+  },
+  {
+    "id": 30,
+    "name": "Battle Cantabile",
+    "user_ids": [25],
+    "nen_type_ids": [3],
+    "restriction": "Requires sound produced through the holes pierced across Bonolenov's body.",
+    "description": "Transforms music played by air rushing through his body into conjured phenomena, such as Jupiter or a battle spear."
+  },
+  {
+    "id": 31,
+    "name": "Memory Bomb & Psychometry",
+    "user_ids": [26],
+    "nen_type_ids": [6],
+    "restriction": "Must make direct skin contact to read memories; target can only recall pure, unfiltered memories.",
+    "description": "Reads exact memories through touch and fires conjured Memory Bombs that instantly transfer those memories into others."
+  },
+  {
+    "id": 32,
+    "name": "Gallery Fake",
+    "user_ids": [27],
+    "nen_type_ids": [3],
+    "restriction": "Copies vanish after 24 hours; cannot replicate living organisms (only corpses) or Nen abilities.",
+    "description": "Touching an object with his left hand creates an exact physical duplicate in his right hand, also functioning as En."
+  },
+  {
+    "id": 33,
+    "name": "Dragon Dive",
+    "user_ids": [28],
+    "nen_type_ids": [2, 4],
+    "restriction": "Splits one massive aura dragon into hundreds of lethal arrows raining over a wide zone.",
+    "description": "Projects a gigantic aura dragon (Dragon Head) and shatters it into a devastating aerial barrage."
+  },
+  {
+    "id": 34,
+    "name": "Paper Dance",
+    "user_ids": [30],
+    "nen_type_ids": [5],
+    "restriction": "Requires Kalluto's signature hand fan and strips of cut paper.",
+    "description": "Controls thousands of razor-sharp confetti strips capable of slicing steel and spying through attached paper dolls."
+  },
+  {
+    "id": 35,
+    "name": "Spiritual Message & Beelzebub",
+    "user_ids": [33],
+    "nen_type_ids": [5],
+    "restriction": "Beelzebub leaves Pouf's core exposed at microscopic bee size if forced to split completely.",
+    "description": "Spreads hypnotic golden scales to read emotions (Spiritual Message) and splits his body down to cellular clones (Beelzebub)."
+  },
+  {
+    "id": 36,
+    "name": "Rage Incarnate",
+    "user_ids": [34],
+    "nen_type_ids": [1, 2],
+    "restriction": "Triggers intense aura buildup that originally required fury to release, later refined through calm focus.",
+    "description": "Converts massive anger and raw aura into explosive blasts and shape-shifting biological weapons."
+  },
+  {
+    "id": 37,
+    "name": "God's Accomplice",
+    "user_ids": [37],
+    "nen_type_ids": [6],
+    "restriction": "Perfect Plan only works while holding his breath; sharing it requires constant physical contact with an ally.",
+    "description": "Renders Meleoron — and anyone touching him — completely undetectable to all five senses and En."
+  },
+  {
+    "id": 38,
+    "name": "Living Dead Dolls & Fleadom",
+    "user_ids": [38],
+    "nen_type_ids": [1, 5],
+    "restriction": "Must inhabit a corpse to pilot it and use the deceased target's original Nen ability.",
+    "description": "Fires flesh-burrowing fleas that stop blood coagulation and takes control of dead bodies as tactical hosts."
+  },
+  {
+    "id": 39,
+    "name": "Hakoware (Chapter 7 Bankruptcy)",
+    "user_ids": [39],
+    "nen_type_ids": [3, 4],
+    "restriction": "Target must stay within 100 meters for interest to compound every 10 seconds; Knuckle cannot harm them physically to recover aura.",
+    "description": "Lends aura via an indestructible mascot (A.P.R.) that charges 10% interest; exceeding total reserves forces 30 days of Zetsu."
+  },
+  {
+    "id": 40,
+    "name": "Hotel Rafflesia",
+    "user_ids": [40],
+    "nen_type_ids": [5],
+    "restriction": "Captures body parts struck cleanly by Shoot's flying floating hands.",
+    "description": "Controls three levitating hands and a miniature birdcage that seals struck body parts or targets inside."
+  },
+  {
+    "id": 41,
+    "name": "Wink Blue",
+    "user_ids": [41],
+    "nen_type_ids": [1],
+    "restriction": "Can only track up to three targets previously seen directly with her own right eye.",
+    "description": "Turns Palm's crystal ball into a real-time remote surveillance feed tracking her target's exact movements."
+  },
+  {
+    "id": 42,
+    "name": "14 Devils",
+    "user_ids": [42],
+    "nen_type_ids": [4],
+    "restriction": "Divides Razor's aura reserves among the summoned numbered beasts; stronger beasts cost more numbers.",
+    "description": "Emits up to 14 loyal Nen beasts capable of superhuman dodgeball teamwork, merging, and brutal offensive strikes."
+  },
+  {
+    "id": 43,
+    "name": "Nanika (Wish Granting)",
+    "user_ids": [29],
+    "nen_type_ids": [6],
+    "restriction": "Normal wishers must fulfill three escalating requests; Killua alone can issue direct commands without penalty.",
+    "description": "An enigmatic, seemingly limitless reality-warping power residing inside Alluka capable of healing any injury or erasing lives."
+  },
+  {
+    "id": 44,
+    "name": "Swordsmanship & En Zone",
+    "user_ids": [20],
+    "nen_type_ids": [1],
+    "restriction": "Relies on Nobunaga's compact 4-meter En radius matched precisely to his katana draw reach.",
+    "description": "Master iaido slash delivering instant lethal counters against anyone stepping inside his En circle."
+  },
+  {
+    "id": 45,
+    "name": "Black Widow",
+    "user_ids": [41],
+    "nen_type_ids": [1],
+    "restriction": "Consumes massive aura to maintain full-body defensive armor over Palm's hair.",
+    "description": "Wraps Palm's enhanced hair around her body like indestructible obsidian armor, greatly multiplying defense."
+  },
+  {
+    "id": 46,
+    "name": "Gungi Genius (Unconscious Awakening)",
+    "user_ids": [35],
+    "nen_type_ids": [1],
+    "restriction": "Activates solely while playing Gungi; Komugi vowed to forfeit her life if she ever loses a game.",
+    "description": "Unconsciously awakens Nen purely to push her strategic Gungi mastery beyond even King Meruem's genius."
   }
 ]

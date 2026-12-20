@@ -4,9 +4,9 @@
     "name": "Hunter Association",
     "aliases": ["The Association"],
     "type": "Organization",
-    "leader_id": 7,
+    "leader_id": 45,
     "base": "Global / Central City",
-    "member_ids": [1, 2, 3, 4, 5, 7, 10, 12, 13, 14, 17],
+    "member_ids": [1, 2, 3, 4, 5, 7, 10, 12, 13, 14, 17, 39, 40, 41, 42, 43, 44, 45],
     "description": "An elite global organization that licenses Hunters to explore uncharted territories, hunt criminals, discover rare treasures, and safeguard humanity."
   },
   {
@@ -16,7 +16,7 @@
     "type": "Criminal Syndicate",
     "leader_id": 6,
     "base": "Meteor City",
-    "member_ids": [5, 6, 11, 12, 15],
+    "member_ids": [5, 6, 11, 12, 15, 19, 20, 21, 22, 23, 24, 25, 26, 27, 30],
     "description": "A notorious Class-A gang of thieves known for their 12-legged spider tattoos. Founded in Meteor City, members can be replaced by killing a current Spider."
   },
   {
@@ -26,7 +26,7 @@
     "type": "Assassination Family",
     "leader_id": 18,
     "base": "Kukuroo Mountain",
-    "member_ids": [2, 12, 18],
+    "member_ids": [2, 12, 18, 28, 29, 30, 31, 32],
     "description": "The world's deadliest family of assassins, known for silver-haired prodigies, extreme conditioning, and immunity to poisons and electricity."
   },
   {
@@ -34,9 +34,9 @@
     "name": "Zodiacs",
     "aliases": ["The Twelve"],
     "type": "Executive Council",
-    "leader_id": 7,
+    "leader_id": 45,
     "base": "Hunter Association Headquarters",
-    "member_ids": [3, 4, 13],
+    "member_ids": [3, 4, 13, 44, 45],
     "description": "The twelve elite Hunters appointed by Chairman Netero to serve as counselors and acting executives of the Hunter Association."
   },
   {
@@ -46,7 +46,7 @@
     "type": "Invasive Species",
     "leader_id": 8,
     "base": "NGL / East Gorteau",
-    "member_ids": [8, 9],
+    "member_ids": [8, 9, 33, 34, 36, 37, 38],
     "description": "A Category B quarantine-level threat that passes traits of consumed prey to its offspring, evolving human intelligence and overwhelming Nen."
   },
   {
