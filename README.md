@@ -2,7 +2,7 @@
 
 ![Tests](https://github.com/iftiship/hxh-api/actions/workflows/tests.yml/badge.svg)
 
-A clean, fast, relational REST API for the **Hunter × Hunter** universe — complete with a dark interactive documentation & gallery website served directly from FastAPI.
+A REST API for characters, Nen types, techniques, Hatsu abilities, Greed Island cards, affiliations, battles, locations, arcs, and episodes from Hunter × Hunter. Hosted live at [hxh-api-6khk.onrender.com](https://hxh-api-6khk.onrender.com/) with an interactive explorer and Swagger docs, or run it yourself locally. All the data is JSON files in [`data/`](data), so you can also read those directly without running anything.
 
 ## Live Deployment
 
