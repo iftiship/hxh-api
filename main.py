@@ -109,7 +109,7 @@ def build_stats(char: dict) -> dict:
 app = FastAPI(
     title="Hunter × Hunter API",
     description="A clean, fast, relational REST API for the Hunter × Hunter universe — characters, Nen types & techniques, Hatsu abilities, Greed Island cards, affiliations, battles, locations, and story arcs.",
-    version="1.0.0",
+    version="1.1.0",
 )
 
 app.add_middleware(
@@ -126,7 +126,7 @@ v1 = APIRouter(prefix="/api/v1")
 
 @app.get("/health", tags=["General"])
 def health():
-    return {"status": "ok", "version": "1.0.0"}
+    return {"status": "ok", "version": "1.1.0"}
 
 
 @v1.get("", tags=["General"])
@@ -134,7 +134,7 @@ def health():
 def api_root():
     return {
         "name": "Hunter × Hunter API",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "auth_required": False,
         "docs": "/docs",
         "counts": {
