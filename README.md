@@ -48,7 +48,7 @@ uvicorn main:app --reload
 
 ## Run Tests
 
-```powershell
+```sh
 pip install -r requirements-dev.txt
 pytest -v
 ```
@@ -59,3 +59,7 @@ pytest -v
 2. Create a **Web Service** on [Render](https://render.com).
 3. Build command: `pip install -r requirements.txt`
 4. Start command: `uvicorn main:app --host 0.0.0.0 --port $PORT`
+
+## License
+
+Code is licensed under the [MIT License](LICENSE). *Hunter × Hunter* was created by Yoshihiro Togashi — this is a fan-made project and claims no ownership of the original characters, data, or artwork.
