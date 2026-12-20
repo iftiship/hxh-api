@@ -1,4 +1,4 @@
-# Hunter × Hunter API v1.2.0
+# Hunter × Hunter API
 
 ![Tests](https://github.com/iftiship/hxh-api/actions/workflows/tests.yml/badge.svg)
 
