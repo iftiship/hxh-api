@@ -1,3 +1,5 @@
+![Hunter × Hunter API banner](static/assets/readme-banner.jpg)
+
 # Hunter × Hunter API
 
 ![Tests](https://github.com/iftiship/hxh-api/actions/workflows/tests.yml/badge.svg)
