@@ -104,6 +104,17 @@ class Arc(BaseModel):
     summary: str
 
 
+class Episode(BaseModel):
+    id: int
+    episode_number: int
+    title: str
+    japanese_title: str
+    arc_id: int
+    aired: Optional[str] = None
+    duration_minutes: int
+    synopsis: str
+
+
 class Character(BaseModel):
     id: int
     name: str

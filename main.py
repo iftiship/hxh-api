@@ -16,6 +16,7 @@ from models import (
     Character,
     CharacterFullProfile,
     CharacterStats,
+    Episode,
     GreedIslandCard,
     Location,
     NenAbility,
@@ -45,6 +46,7 @@ AFFILIATIONS = load_json("affiliations.json")
 BATTLES = load_json("battles.json")
 LOCATIONS = load_json("locations.json")
 ARCS = load_json("arcs.json")
+EPISODES = load_json("episodes.json")
 
 CHAR_MAP = {c["id"]: c for c in CHARACTERS}
 NEN_TYPE_MAP = {n["id"]: n for n in NEN_TYPES}
@@ -53,6 +55,7 @@ AFF_MAP = {a["id"]: a for a in AFFILIATIONS}
 BATTLE_MAP = {b["id"]: b for b in BATTLES}
 LOC_MAP = {l["id"]: l for l in LOCATIONS}
 ARC_MAP = {a["id"]: a for a in ARCS}
+EPISODE_MAP = {e["episode_number"]: e for e in EPISODES}
 
 
 def paginate(items: list[dict], page: int, per_page: int, request: Request) -> dict:
@@ -109,7 +112,7 @@ def build_stats(char: dict) -> dict:
 app = FastAPI(
     title="Hunter × Hunter API",
     description="A clean, fast, relational REST API for the Hunter × Hunter universe — characters, Nen types & techniques, Hatsu abilities, Greed Island cards, affiliations, battles, locations, and story arcs.",
-    version="1.1.0",
+    version="1.2.0",
 )
 
 app.add_middleware(
@@ -126,7 +129,7 @@ v1 = APIRouter(prefix="/api/v1")
 
 @app.get("/health", tags=["General"])
 def health():
-    return {"status": "ok", "version": "1.1.0"}
+    return {"status": "ok", "version": "1.2.0"}
 
 
 @v1.get("", tags=["General"])
@@ -134,7 +137,7 @@ def health():
 def api_root():
     return {
         "name": "Hunter × Hunter API",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "auth_required": False,
         "docs": "/docs",
         "counts": {
@@ -147,6 +150,7 @@ def api_root():
             "battles": len(BATTLES),
             "locations": len(LOCATIONS),
             "arcs": len(ARCS),
+            "episodes": len(EPISODES),
         },
         "endpoints": [
             "/api/v1/characters",
@@ -166,6 +170,9 @@ def api_root():
             "/api/v1/battles",
             "/api/v1/locations",
             "/api/v1/arcs",
+            "/api/v1/arcs/{id}/episodes",
+            "/api/v1/episodes",
+            "/api/v1/episodes/{episode_number}",
         ],
     }
 
@@ -481,6 +488,45 @@ def get_arc(arc_id: int):
     return item
 
 
+@v1.get("/arcs/{arc_id}/episodes", response_model=list[Episode], tags=["Arcs"])
+def get_arc_episodes(arc_id: int):
+    if arc_id not in ARC_MAP:
+        raise HTTPException(status_code=404, detail=f"Arc with id {arc_id} not found")
+    return [e for e in EPISODES if e["arc_id"] == arc_id]
+
+
+# ─── Episodes ─────────────────────────────────────────────────────────────────
+
+@v1.get("/episodes", response_model=PaginatedResponse[Episode], tags=["Episodes"])
+def list_episodes(
+    request: Request,
+    page: int = Query(1, ge=1),
+    per_page: int = Query(12, ge=1, le=100),
+    q: Optional[str] = Query(None, description="Search episode title or synopsis"),
+    arc_id: Optional[int] = Query(None, description="Filter by arc ID (1-7)"),
+):
+    results = EPISODES
+    if q:
+        ql = q.lower()
+        results = [
+            e for e in results
+            if ql in e["title"].lower()
+            or ql in e.get("japanese_title", "").lower()
+            or ql in e.get("synopsis", "").lower()
+        ]
+    if arc_id is not None:
+        results = [e for e in results if e["arc_id"] == arc_id]
+    return paginate(results, page, per_page, request)
+
+
+@v1.get("/episodes/{episode_number}", response_model=Episode, tags=["Episodes"])
+def get_episode(episode_number: int):
+    item = EPISODE_MAP.get(episode_number)
+    if not item:
+        raise HTTPException(status_code=404, detail=f"Episode {episode_number} not found")
+    return item
+
+
 app.include_router(v1)
 
 if STATIC_DIR.exists():
@@ -492,4 +538,4 @@ def serve_portal():
     index_file = STATIC_DIR / "index.html"
     if index_file.exists():
         return FileResponse(index_file)
-    return {"name": "Hunter × Hunter API", "version": "1.0.0", "docs": "/docs", "api": "/api/v1"}
+    return {"name": "Hunter × Hunter API", "version": "1.2.0", "docs": "/docs", "api": "/api/v1"}

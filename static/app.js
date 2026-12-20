@@ -10,6 +10,7 @@ const RESOURCES = [
   { key: "battles", label: "Battles", endpoint: "/battles", paginated: true },
   { key: "locations", label: "Locations", endpoint: "/locations", paginated: false },
   { key: "arcs", label: "Arcs", endpoint: "/arcs", paginated: false },
+  { key: "episodes", label: "Episodes", endpoint: "/episodes", paginated: true },
 ];
 
 const DOC_GROUPS = [
@@ -63,6 +64,15 @@ const DOC_GROUPS = [
       { path: "/api/v1/locations/{id}", test: "/api/v1/locations/6", desc: "Single location by ID (e.g. 6 = Greed Island)." },
       { path: "/api/v1/arcs", test: "/api/v1/arcs", desc: "All 8 canonical story arcs in order with episode & chapter ranges." },
       { path: "/api/v1/arcs/{id}", test: "/api/v1/arcs/6", desc: "Single story arc by ID (e.g. 6 = Chimera Ant Arc)." },
+      { path: "/api/v1/arcs/{id}/episodes", test: "/api/v1/arcs/1/episodes", desc: "All 2011 anime episodes belonging to an arc." },
+    ],
+  },
+  {
+    id: "doc-episodes",
+    title: "Episodes (2011 Anime — 148 Total)",
+    routes: [
+      { path: "/api/v1/episodes", test: "/api/v1/episodes?page=1&per_page=9", desc: "Paginated list of all 148 Hunter × Hunter (2011) episodes. Query: page, per_page, q, arc_id." },
+      { path: "/api/v1/episodes/{episode_number}", test: "/api/v1/episodes/131", desc: "Single episode by number (e.g. 131 = Anger × And × Light)." },
     ],
   },
 ];
@@ -205,6 +215,7 @@ async function initHero() {
       battles: "Battles",
       locations: "Locations",
       arcs: "Arcs",
+      episodes: "Episodes",
     };
     document.getElementById("statsStrip").innerHTML = Object.entries(counts)
       .map(
@@ -378,6 +389,19 @@ function cardFields(resourceKey, item) {
         chips: [`${item.location_ids.length} locations`],
         path: `/api/v1/arcs/${item.id}`,
         foot: "Inspect arc →",
+      };
+    case "episodes":
+      return {
+        accent: item.arc_id === 6 ? "#ef4444" : item.arc_id === 5 ? "#f59e0b" : item.arc_id === 4 ? "#8b5cf6" : "#10b981",
+        watermark: `E${padId(item.episode_number)}`,
+        serial: `EP ${padId(item.episode_number)}`,
+        badge: `Arc #${item.arc_id}`,
+        title: item.title,
+        subHtml: `${item.aired ? escapeHtml(item.aired) : "TBA"} · ${item.duration_minutes} min`,
+        desc: item.synopsis,
+        chips: [item.japanese_title || `Episode ${item.episode_number}`],
+        path: `/api/v1/episodes/${item.episode_number}`,
+        foot: "Inspect episode →",
       };
     default:
       return {

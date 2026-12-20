@@ -1,4 +1,6 @@
-# Hunter × Hunter API v1.1.0
+# Hunter × Hunter API v1.2.0
+
+![Tests](https://github.com/iftiship/hxh-api/actions/workflows/tests.yml/badge.svg)
 
 A clean, fast, relational REST API for the **Hunter × Hunter** universe — complete with a dark interactive documentation & gallery website served directly from FastAPI.
 
@@ -24,13 +26,21 @@ cd "c:\Users\user\Documents\Vibe coding\hxh-api"
 - `/api/v1/affiliations` — 6 major factions (Phantom Troupe, Zoldycks, Hunter Association, Zodiacs, Chimera Ants, Nostrade Family)
 - `/api/v1/battles` — 15 iconic battles linked to arcs, locations & participants
 - `/api/v1/locations` — 10 major locations
-- `/api/v1/arcs` — All 8 canonical story arcs
+- `/api/v1/arcs` — All 8 canonical story arcs (`/{id}/episodes` returns arc episodes)
+- `/api/v1/episodes` — All 148 Hunter × Hunter (2011) episodes with air dates, Japanese titles, synopses & linked `arc_id`
 
 ## Consistent Response Shape
 
 - Paginated lists return: `{ "data": [...], "meta": { ... }, "links": { ... } }`
 - Search parameter everywhere: `?q=`
 - All IDs are integers (`GET /api/v1/characters/2` → Killua Zoldyck)
+
+## Run Tests
+
+```powershell
+pip install -r requirements-dev.txt
+pytest -v
+```
 
 ## Free Hosting (Render)
 
