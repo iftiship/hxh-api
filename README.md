@@ -33,7 +33,7 @@ uvicorn main:app --reload
 - `/api/v1/nen-types` — 6 Nen types with exact hexagon affinity % and water divination tests
 - `/api/v1/nen-techniques` — 11 Basic & Advanced techniques
 - `/api/v1/nen-abilities` — 58 Hatsu abilities linked to users & Nen types
-- `/api/v1/greed-island-cards` — 20 iconic cards with numbers, ranks (`SS–F`), categories & effects
+- `/api/v1/greed-island-cards` — 104 cards (all 100 canonical Specified Slot cards `000–099` + 4 iconic Spell cards) with numbers, ranks (`SS–F`), categories & effects
 - `/api/v1/affiliations` — 6 major factions (Phantom Troupe, Zoldycks, Hunter Association, Zodiacs, Chimera Ants, Nostrade Family)
 - `/api/v1/battles` — 15 iconic battles linked to arcs, locations & participants
 - `/api/v1/locations` — 10 major locations

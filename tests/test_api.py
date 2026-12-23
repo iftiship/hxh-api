@@ -58,7 +58,7 @@ def test_api_root_counts():
     assert counts["nen_types"] == 6
     assert counts["nen_techniques"] == 11
     assert counts["nen_abilities"] == 58
-    assert counts["greed_island_cards"] == 20
+    assert counts["greed_island_cards"] == 104
     assert counts["affiliations"] == 6
     assert counts["battles"] == 15
     assert counts["locations"] == 10
@@ -224,8 +224,10 @@ def test_nen_endpoints():
 
 
 def test_world_and_cards_endpoints():
-    assert client.get("/api/v1/greed-island-cards/4").json()["card_number"] == "017"
-    assert client.get("/api/v1/greed-island-cards?rank=SS").json()["meta"]["total"] >= 4
+    assert client.get("/api/v1/greed-island-cards/18").json()["card_number"] == "017"
+    specified = [c for c in main.GREED_ISLAND_CARDS if c["category"] == "Specified Slot"]
+    assert [c["card_number"] for c in specified] == [f"{i:03d}" for i in range(100)]
+    assert client.get("/api/v1/greed-island-cards?rank=SS").json()["meta"]["total"] == 5
     assert client.get("/api/v1/affiliations/2").json()["name"] == "Phantom Troupe"
     assert len(client.get("/api/v1/affiliations/6").json()["member_ids"]) == 3
     assert client.get("/api/v1/battles/7").json()["participant_ids"] == [11, 50]

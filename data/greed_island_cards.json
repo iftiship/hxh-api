@@ -5,7 +5,7 @@
     "name": "Ruler's Blessing",
     "rank": "SS",
     "category": "Specified Slot",
-    "effect": "A castle town where every citizen follows the holder's laws; only obtainable by beating the game's grand quiz."
+    "effect": "A castle and town of 10,000 citizens who obey every law set by the holder; awarded for winning Greed Island's grand quiz."
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "name": "Patch of Forest",
     "rank": "SS",
     "category": "Specified Slot",
-    "effect": "The entrance to the Giant's Forest, home to rare species that never attack humans."
+    "effect": "Entrance to the Mountain God's Garden, a vast forest populated by rare endemic creatures that never attack humans."
   },
   {
     "id": 3,
@@ -21,114 +21,786 @@
     "name": "Plot of Beach",
     "rank": "SS",
     "category": "Specified Slot",
-    "effect": "The entrance to Poseidon's Cavern, awarded by defeating Razor's dodgeball team in Soufrabi."
+    "effect": "Entrance to Poseidon's Cavern, an ever-changing subterranean cave awarded by defeating Razor's dodgeball team in Soufrabi."
   },
   {
     "id": 4,
+    "card_number": "003",
+    "name": "Pitcher of Eternal Water",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A jar that continuously produces 1,440 liters of clean, fresh drinking water every day."
+  },
+  {
+    "id": 5,
+    "card_number": "004",
+    "name": "Skin Care Hot Springs",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A hot spring that cures every skin ailment; bathing for 30 minutes a day leaves skin as smooth as a baby's."
+  },
+  {
+    "id": 6,
+    "card_number": "005",
+    "name": "Spirited Away Hollow",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Entering and exiting this hollow drops you in a secluded random location, letting you return to the entrance anytime for free."
+  },
+  {
+    "id": 7,
+    "card_number": "006",
+    "name": "Liquor Spring",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Spring water that turns into a random, exquisite alcoholic beverage after sitting for one week."
+  },
+  {
+    "id": 8,
+    "card_number": "007",
+    "name": "Pregnancy Stones",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Carrying a 3-kilogram stone for one month makes the bearer pregnant regardless of gender; separate stones select the child's sex."
+  },
+  {
+    "id": 9,
+    "card_number": "008",
+    "name": "Mystery Pond",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Releasing one fish into this pond yields two the next day, breeding any species regardless of its natural habitat."
+  },
+  {
+    "id": 10,
+    "card_number": "009",
+    "name": "Tree of Plenty",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A tree that bears a full crop of random, delicious fruits every single day no matter how much is picked."
+  },
+  {
+    "id": 11,
+    "card_number": "010",
+    "name": "Golden Guidebook",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A travel magazine listing the exact times and places where you can meet people who match your ideal type."
+  },
+  {
+    "id": 12,
+    "card_number": "011",
+    "name": "Golden Scales",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "When facing a two-choice dilemma, these scales tip toward whichever option benefits your future most."
+  },
+  {
+    "id": 13,
+    "card_number": "012",
+    "name": "Golden Dictionary",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Every day, certain words glow gold inside this dictionary — memorizing them guarantees they will prove useful someday."
+  },
+  {
+    "id": 14,
+    "card_number": "013",
+    "name": "Luck Bankbook",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Deposits your small everyday moments of good luck and lets you withdraw their accumulated value as money."
+  },
+  {
+    "id": 15,
+    "card_number": "014",
+    "name": "Connection Severing Scissors",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Cutting someone out of a photograph ensures you will never cross paths with them again. The effect is permanent."
+  },
+  {
+    "id": 16,
+    "card_number": "015",
+    "name": "Fickle Genie",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A genie who grants three wishes, though each comes with mischievous, unpredictable twists and conditions."
+  },
+  {
+    "id": 17,
+    "card_number": "016",
+    "name": "Fairy King's Advice",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Summons the Fairy King, who gives sharp, accurate advice on your shortcomings — even when you didn't ask."
+  },
+  {
+    "id": 18,
     "card_number": "017",
     "name": "Angel's Breath",
     "rank": "SS",
     "category": "Specified Slot",
-    "effect": "An angel appears and completely heals any wound, illness, or missing limb with one breath. Single use."
+    "effect": "Summons an angel whose single breath completely cures one person of any wound, poison, or illness. Single use."
   },
   {
-    "id": 5,
+    "id": 19,
+    "card_number": "018",
+    "name": "Imp's Wink",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A mischievous imp winks at you, giving you an unforgettable moment of pure exhilaration — addictive with repeated use."
+  },
+  {
+    "id": 20,
+    "card_number": "019",
+    "name": "Poltergeist Pillow",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Enables astral projection while sleeping so your spirit can walk through walls unseen. Failing to return within 24 hours makes you a ghost."
+  },
+  {
+    "id": 21,
+    "card_number": "020",
+    "name": "Mood Clock",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Turning the clock hands adjusts your emotional state on demand; setting it to noon keeps you in total serenity."
+  },
+  {
+    "id": 22,
+    "card_number": "021",
+    "name": "X-Ray Goggles",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Goggles with an adjustable depth dial that let the wearer see right through solid objects and walls."
+  },
+  {
+    "id": 23,
     "card_number": "022",
     "name": "Toraemon",
     "rank": "A",
     "category": "Specified Slot",
-    "effect": "A cat-like creature that stores up to 200 items inside its dimensional pouch."
+    "effect": "An endangered creature that stuffs random objects into its 4-D belly pocket, often yielding rare and valuable items."
   },
   {
-    "id": 6,
+    "id": 24,
+    "card_number": "023",
+    "name": "Tome of a Thousand Tales",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Shows a brand-new story every time it is opened; a special bookmark is needed to save and continue reading a specific tale."
+  },
+  {
+    "id": 25,
+    "card_number": "024",
+    "name": "Hypothetical T.V.",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Enter any 'what if' scenario on the remote to watch and record a 30-hour documentary exploring the outcome."
+  },
+  {
+    "id": 26,
     "card_number": "025",
     "name": "Risky Dice",
     "rank": "B",
     "category": "Specified Slot",
-    "effect": "A 20-sided die: 19 sides grant tremendous good luck, 1 side brings catastrophic misfortune."
+    "effect": "A 20-sided die: 19 sides grant extraordinary good luck, while 1 dreaded side brings catastrophic misfortune."
   },
   {
-    "id": 7,
-    "card_number": "031",
-    "name": "Blue Planet",
-    "rank": "SS",
-    "category": "Specified Slot",
-    "effect": "A one-of-a-kind blue jewel radiating light from space; can only be found inside Greed Island."
-  },
-  {
-    "id": 8,
-    "card_number": "041",
-    "name": "Night Jade",
+    "id": 27,
+    "card_number": "026",
+    "name": "Night Shift Dwarves",
     "rank": "A",
     "category": "Specified Slot",
-    "effect": "A cursed jewel said to be blessed by the devil, granting wealth at the cost of deadly danger."
+    "effect": "Summons seven tiny helpers who perform any task you are personally capable of doing — strictly while you sleep."
   },
   {
-    "id": 9,
+    "id": 28,
+    "card_number": "027",
+    "name": "Book of V.I.P. Passes",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "A booklet of passes granting immediate VIP access and free entry to almost any venue, event, or location."
+  },
+  {
+    "id": 29,
+    "card_number": "028",
+    "name": "Capricious Remote",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Adjusts ten emotions a target feels toward another person on a 1–10 scale. Cannot alter how they feel about the user."
+  },
+  {
+    "id": 30,
+    "card_number": "029",
+    "name": "Pre-Order Vouchers",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Write the name of any product or limited-release item on a voucher to guarantee a reservation for it."
+  },
+  {
+    "id": 31,
+    "card_number": "030",
+    "name": "Favor Cushion",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Anyone who sits on this cushion is compelled to grant one reasonable favor to the owner."
+  },
+  {
+    "id": 32,
+    "card_number": "031",
+    "name": "Double Postcard to the Dead",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A book of 1,000 return postcards. Mailing one addressed to a deceased person brings a handwritten reply the next day."
+  },
+  {
+    "id": 33,
+    "card_number": "032",
+    "name": "Parrot Candy",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Eating this candy lets you perfectly mimic any person's voice until the next time you consume food or drink."
+  },
+  {
+    "id": 34,
+    "card_number": "033",
+    "name": "Hormone Cookies",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Each cookie temporarily switches the consumer's biological sex for 24 hours. Comes in 10 boxes of 20 cookies."
+  },
+  {
+    "id": 35,
+    "card_number": "034",
+    "name": "Universal Survey",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Write any question and hand it to someone; they are forced to answer with complete honesty."
+  },
+  {
+    "id": 36,
+    "card_number": "035",
+    "name": "Chameleon Cat",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "An easily tamed endangered animal that shapeshifts into any creature while keeping its original mass."
+  },
+  {
+    "id": 37,
+    "card_number": "036",
+    "name": "Recycling Room",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Restores any broken item placed inside to brand-new condition after 24 hours — as long as the door stays closed."
+  },
+  {
+    "id": 38,
+    "card_number": "037",
+    "name": "Fledgling Athlete",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal athlete hatches extraordinary athletic potential."
+  },
+  {
+    "id": 39,
+    "card_number": "038",
+    "name": "Fledgling Artist",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal artist unlocks top-tier artistic talent."
+  },
+  {
+    "id": 40,
+    "card_number": "039",
+    "name": "Fledgling Politician",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal leader nurtures elite political ability."
+  },
+  {
+    "id": 41,
+    "card_number": "040",
+    "name": "Fledgling Musician",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal musician cultivates world-class musical skill."
+  },
+  {
+    "id": 42,
+    "card_number": "041",
+    "name": "Fledgling Pilot",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal pilot develops exceptional piloting mastery."
+  },
+  {
+    "id": 43,
+    "card_number": "042",
+    "name": "Fledgling Novelist",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal writer builds extraordinary storytelling talent."
+  },
+  {
+    "id": 44,
+    "card_number": "043",
+    "name": "Fledgling Gambler",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal gambler sharpens unmatched wagering instincts."
+  },
+  {
+    "id": 45,
+    "card_number": "044",
+    "name": "Fledgling Actor",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal actor unlocks commanding theatrical talent."
+  },
+  {
+    "id": 46,
+    "card_number": "045",
+    "name": "Fledgling CEO",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Warming this egg for 3 hours daily while envisioning your ideal executive develops brilliant business acumen."
+  },
+  {
+    "id": 47,
     "card_number": "046",
     "name": "Gold Dust Girl",
     "rank": "A",
     "category": "Specified Slot",
-    "effect": "A girl who sheds 500 grams of pure gold dust from her body every day."
+    "effect": "A girl who sheds 500 grams of pure gold dust from her body every single day."
   },
   {
-    "id": 10,
-    "card_number": "051",
-    "name": "Sage's Aquamarine",
+    "id": 48,
+    "card_number": "047",
+    "name": "Sleeping Girl",
     "rank": "A",
     "category": "Specified Slot",
-    "effect": "Allows its owner to gain lifelong loyal friends of the highest intellect."
+    "effect": "A girl who sleeps in your place so you can stay wide awake and active 24 hours a day with zero fatigue."
   },
   {
-    "id": 11,
+    "id": 49,
+    "card_number": "048",
+    "name": "Aromatherapy Girl",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A girl who radiates the exact scent best suited to relax, comfort, or invigorate whoever is beside her."
+  },
+  {
+    "id": 50,
+    "card_number": "049",
+    "name": "Miniature Mermaid",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A tiny mermaid who lives in a glass tank and sings mesmerizing melodies that heal stress when kept happy."
+  },
+  {
+    "id": 51,
+    "card_number": "050",
+    "name": "Miniature Dino",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A palm-sized dinosaur whose offspring hatch adapted to whatever environment the egg is kept in."
+  },
+  {
+    "id": 52,
+    "card_number": "051",
+    "name": "Miniature Dragon",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A palm-sized dragon that obeys its master loyally and breathes fiery blasts once raised carefully."
+  },
+  {
+    "id": 53,
+    "card_number": "052",
+    "name": "Pearl Locusts",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Swarming locusts each carrying a lustrous pearl inside their abdomen, harvested cleanly in seasonal waves."
+  },
+  {
+    "id": 54,
+    "card_number": "053",
+    "name": "King White Stag Beetle",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A regal white beetle that uses pheromones to summon swarms of other insects to carry out its master's bidding."
+  },
+  {
+    "id": 55,
+    "card_number": "054",
+    "name": "Millennium Butterfly",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A legendary butterfly whose capture brings immense family prosperity for generations to come."
+  },
+  {
+    "id": 56,
+    "card_number": "055",
+    "name": "Revenge Shop",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Tell the shopkeeper your grievance and he exacts proportionate revenge on the target — or worse, if you pay extra."
+  },
+  {
+    "id": 57,
+    "card_number": "056",
+    "name": "Perfect Memory Studio",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Specify any date and time from your life to receive crystal-clear photographs of yourself at that exact moment."
+  },
+  {
+    "id": 58,
+    "card_number": "057",
+    "name": "Hideout Realtor",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Constructs a completely secret, soundproof room inside any location you specify — invisible to outsiders."
+  },
+  {
+    "id": 59,
+    "card_number": "058",
+    "name": "Secrets Video Rental",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Lets you rent a videotape revealing someone's deepest secret, provided you never show or speak about it to anyone."
+  },
+  {
+    "id": 60,
+    "card_number": "059",
+    "name": "Instant Foreign Language School",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Tracks every hour spent studying inside, letting you fluently master a chosen language in record time."
+  },
+  {
+    "id": 61,
+    "card_number": "060",
+    "name": "Long Lost Delivery",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Call the hotline to have any item lost within the past month delivered straight back to you the next day."
+  },
+  {
+    "id": 62,
+    "card_number": "061",
+    "name": "Vending Check-Up",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "For 500 Jenny, performs an instant full-body medical scan displaying either 'Normal' or 'Anomaly Detected'."
+  },
+  {
+    "id": 63,
+    "card_number": "062",
+    "name": "Club 'You Rule'",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Everyone inside this club treats you like royalty and obeys your requests while you remain on the premises."
+  },
+  {
+    "id": 64,
     "card_number": "063",
+    "name": "Virtual Restaurant",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Serves any meal you imagine with lifelike taste and satisfaction — leaving you completely full with zero calories."
+  },
+  {
+    "id": 65,
+    "card_number": "064",
+    "name": "Witch's Love Potion",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Kissing someone while holding a pill under your tongue makes them fall deeply in love with you."
+  },
+  {
+    "id": 66,
+    "card_number": "065",
+    "name": "Witch's Rejuvenation Potion",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A bottle of 100 pills that make the consumer physically younger by one year per pill while keeping all memories. Exceeding your age is fatal."
+  },
+  {
+    "id": 67,
+    "card_number": "066",
+    "name": "Witch's Diet Pills",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "A bottle of 200 pills that shed 1 kilogram of body weight per pill. Exceeding your total body weight is fatal."
+  },
+  {
+    "id": 68,
+    "card_number": "067",
     "name": "Doyen's Growth Pills",
     "rank": "B",
     "category": "Specified Slot",
-    "effect": "Rapidly enhances physical growth, strength, and stamina."
+    "effect": "A bottle of 100 pills that permanently increase the consumer's height by 1 centimeter per pill."
   },
   {
-    "id": 12,
-    "card_number": "069",
-    "name": "Paladin's Necklace",
-    "rank": "D",
+    "id": 69,
+    "card_number": "068",
+    "name": "Doyen's Virility Pills",
+    "rank": "A",
     "category": "Specified Slot",
-    "effect": "Dispels any curse placed upon the wearer and undoes curses on touched cards."
+    "effect": "A bottle of 500 stamina-boosting pills that dramatically heighten physical vitality and endurance."
   },
   {
-    "id": 13,
+    "id": 70,
+    "card_number": "069",
+    "name": "Doyen's Hair Restorer",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "A potent hair-growth tonic (200 ml). Gloves must be worn during application or hair grows on your palms and fingers."
+  },
+  {
+    "id": 71,
+    "card_number": "070",
+    "name": "Mad Scientist's Steroids",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A week-long set of foul-tasting liquid bottles that sculpts muscle mass without exercise when consumed daily."
+  },
+  {
+    "id": 72,
+    "card_number": "071",
+    "name": "Mad Scientist's Pheromones",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A body ointment that massively boosts attraction from others — uncontrollable, often drawing relentless crowds."
+  },
+  {
+    "id": 73,
+    "card_number": "072",
+    "name": "Mad Scientist's Plastic Surgery",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Reshapes your face to match any inserted photo. Unlimited uses, but carries a 5% failure rate and 1% chance of breaking."
+  },
+  {
+    "id": 74,
+    "card_number": "073",
+    "name": "Night Jade",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A jewel blessed by the devil that randomly redirects impending danger or misfortune from its owner onto someone else."
+  },
+  {
+    "id": 75,
+    "card_number": "074",
+    "name": "Sage's Aquamarine",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Surrounds its owner with brilliant, trustworthy friends and preserves those lifelong bonds."
+  },
+  {
+    "id": 76,
     "card_number": "075",
     "name": "Wild Luck Alexandrite",
     "rank": "A",
     "category": "Specified Slot",
-    "effect": "Grants extreme once-in-a-lifetime experiences, both lucky and unlucky."
+    "effect": "Brings extraordinary, once-in-a-lifetime experiences — though whether they are lucky or unlucky cannot be chosen."
   },
   {
-    "id": 14,
-    "card_number": "081",
-    "name": "Pregnancy Stones",
-    "rank": "S",
-    "category": "Specified Slot",
-    "effect": "Carrying a 3-pound stone for one month guarantees the birth of a healthy child regardless of gender."
-  },
-  {
-    "id": 15,
-    "card_number": "084",
-    "name": "Witch's Rejuvenation Potion",
-    "rank": "S",
-    "category": "Specified Slot",
-    "effect": "Each pill makes the consumer physically younger by one full year."
-  },
-  {
-    "id": 16,
-    "card_number": "099",
-    "name": "Maiden's Diary",
+    "id": 77,
+    "card_number": "076",
+    "name": "Roaming Ruby",
     "rank": "B",
     "category": "Specified Slot",
-    "effect": "A magical diary that automatically logs personal secrets and adventures."
+    "effect": "A ruby that showers its owner in enormous wealth, though it vanishes if kept in one place for more than a week."
   },
   {
-    "id": 17,
+    "id": 78,
+    "card_number": "077",
+    "name": "Beauty Magnet Emerald",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A gleaming emerald that continuously draws admirers and suitors into its owner's life."
+  },
+  {
+    "id": 79,
+    "card_number": "078",
+    "name": "Lonely Sapphire",
+    "rank": "E",
+    "category": "Specified Slot",
+    "effect": "Brings immense fortune to its holder, but curses them to spend their life in solitude."
+  },
+  {
+    "id": 80,
+    "card_number": "079",
+    "name": "Rainbow Diamond",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A dazzling diamond whose prismatic radiance makes any marriage proposal accepted — its value exceeds billions of Jenny."
+  },
+  {
+    "id": 81,
+    "card_number": "080",
+    "name": "Levitation Stone",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A palm-sized stone that lifts one person into the air; exposure to sunlight is required to keep it floating."
+  },
+  {
+    "id": 82,
+    "card_number": "081",
+    "name": "Blue Planet",
+    "rank": "SS",
+    "category": "Specified Slot",
+    "effect": "A one-of-a-kind blue jewel radiating light from outer space; can only be found inside Greed Island."
+  },
+  {
+    "id": 83,
+    "card_number": "082",
+    "name": "Staff of Judgment",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Point skyward and speak a target's name: severe misfortune strikes whichever of the two carries worse karma."
+  },
+  {
+    "id": 84,
+    "card_number": "083",
+    "name": "Sword of Truth",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "Cuts cleanly through lies and counterfeits; turns to ash after one slash, reforming after a day if the ashes are gathered."
+  },
+  {
+    "id": 85,
+    "card_number": "084",
+    "name": "Paladin's Necklace",
+    "rank": "D",
+    "category": "Specified Slot",
+    "effect": "Shields the wearer from hostile spells and breaks any curse placed on a touched card."
+  },
+  {
+    "id": 86,
+    "card_number": "085",
+    "name": "Sacrifice Armor",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Blocks attacks made with un-carded items, though its randomly assigned durability (1–100 hits) breaks without warning."
+  },
+  {
+    "id": 87,
+    "card_number": "086",
+    "name": "Quiver of Frustration",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Converts remaining arrows into automatic 'Evasion' spells, consuming one arrow per dodged attack."
+  },
+  {
+    "id": 88,
+    "card_number": "087",
+    "name": "Shield of Faith",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Creates a 20-meter zone blocking displacement spells including Relocation, Departure, Drift, and Collision."
+  },
+  {
+    "id": 89,
+    "card_number": "088",
+    "name": "Eternal Hammer",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Anyone struck is hit by a random attack spell and cannot defend with spells. Blocked by Fortress or Paladin's Necklace."
+  },
+  {
+    "id": 90,
+    "card_number": "089",
+    "name": "Tax Collector's Gauntlet",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Casts 'Levy' bypassing all defensive spells, but destroys one random Specified Slot card from your binder per use."
+  },
+  {
+    "id": 91,
+    "card_number": "090",
+    "name": "Memory Helmet",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Ensures the wearer never forgets a single word or sound heard while wearing the helmet."
+  },
+  {
+    "id": 92,
+    "card_number": "091",
+    "name": "Plastic King",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "A 1:1 scale model kit whose parts can be assembled into any fully functional vehicle (fuel not included)."
+  },
+  {
+    "id": 93,
+    "card_number": "092",
+    "name": "Swap Ticket",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "A book of 1,000 tickets. Tearing one in half with someone lets you trade places and live each other's life for 24 hours."
+  },
+  {
+    "id": 94,
+    "card_number": "093",
+    "name": "Book of Life",
+    "rank": "B",
+    "category": "Specified Slot",
+    "effect": "An encyclopedia cataloging every person you have ever interacted with since birth, complete with memories and conversations."
+  },
+  {
+    "id": 95,
+    "card_number": "094",
+    "name": "Bandit's Blade",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "Striking a target triggers Mug, Pickpocket, or Thief at random. Blocked by Fortress or Paladin's Necklace."
+  },
+  {
+    "id": 96,
+    "card_number": "095",
+    "name": "Secret Cape",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Grants the wearer the ongoing concealing effect of the Blackout Curtain spell with no time limit."
+  },
+  {
+    "id": 97,
+    "card_number": "096",
+    "name": "Clairvoyant Snake",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Feed it any C-Rank or higher card and it spits out a fresh Clairvoyance spell card in return."
+  },
+  {
+    "id": 98,
+    "card_number": "097",
+    "name": "3-D Camera",
+    "rank": "A",
+    "category": "Specified Slot",
+    "effect": "Develops photographs as solid, textured three-dimensional objects of adjustable size (main subject only)."
+  },
+  {
+    "id": 99,
+    "card_number": "098",
+    "name": "Silver Dog",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "An endangered silver-furred dog. Feeding it 5 grams of gold daily causes it to excrete 1 kilogram of pure silver."
+  },
+  {
+    "id": 100,
+    "card_number": "099",
+    "name": "Panda Maid",
+    "rank": "S",
+    "category": "Specified Slot",
+    "effect": "An endangered, neat-freak panda who adores children and excels at cooking, cleaning, sewing, and gardening."
+  },
+  {
+    "id": 101,
     "card_number": "1003",
     "name": "Accompany",
     "rank": "E",
@@ -136,7 +808,7 @@
     "effect": "Teleports the caster and everyone within 20 meters to any town or player previously met inside the game."
   },
   {
-    "id": 18,
+    "id": 102,
     "card_number": "1005",
     "name": "Magnetic Force",
     "rank": "D",
@@ -144,7 +816,7 @@
     "effect": "Teleports the caster alone directly to another player previously met in the game."
   },
   {
-    "id": 19,
+    "id": 103,
     "card_number": "1008",
     "name": "Contact",
     "rank": "F",
@@ -152,7 +824,7 @@
     "effect": "Allows remote voice communication with any player the caster has previously met for up to 3 minutes."
   },
   {
-    "id": 20,
+    "id": 104,
     "card_number": "1015",
     "name": "Clairvoyance",
     "rank": "E",
