@@ -30,6 +30,7 @@ from models import (
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 STATIC_DIR = BASE_DIR / "static"
+APP_VERSION = "1.2.0"
 
 
 def load_json(filename: str) -> list[dict]:
@@ -110,7 +111,7 @@ def build_stats(char: dict) -> dict:
 app = FastAPI(
     title="Hunter × Hunter API",
     description="A clean, fast, relational REST API for the Hunter × Hunter universe — characters, Nen types & techniques, Hatsu abilities, Greed Island cards, affiliations, battles, locations, and story arcs.",
-    version="1.2.0",
+    version=APP_VERSION,
 )
 
 app.add_middleware(
@@ -120,14 +121,27 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
+@app.middleware("http")
+async def add_cache_headers(request: Request, call_next):
+    response = await call_next(request)
+    if request.method in ("GET", "HEAD") and response.status_code == 200:
+        path = request.url.path
+        if path == "/health" or path == "/api/v1/characters/random":
+            response.headers["Cache-Control"] = "no-store"
+        elif path.startswith("/api/v1"):
+            response.headers["Cache-Control"] = "public, max-age=3600"
+    return response
+
+
 v1 = APIRouter(prefix="/api/v1")
 
 
 # ─── Overview & Health ────────────────────────────────────────────────────────
 
-@app.get("/health", tags=["General"])
+@app.api_route("/health", methods=["GET", "HEAD"], tags=["General"])
 def health():
-    return {"status": "ok", "version": "1.2.0"}
+    return {"status": "ok", "version": APP_VERSION}
 
 
 @v1.get("", tags=["General"])
@@ -135,7 +149,7 @@ def health():
 def api_root():
     return {
         "name": "Hunter × Hunter API",
-        "version": "1.2.0",
+        "version": APP_VERSION,
         "auth_required": False,
         "docs": "/docs",
         "counts": {
@@ -501,7 +515,7 @@ def list_episodes(
     page: int = Query(1, ge=1),
     per_page: int = Query(12, ge=1, le=100),
     q: Optional[str] = Query(None, description="Search episode title or synopsis"),
-    arc_id: Optional[int] = Query(None, description="Filter by arc ID (1-7)"),
+    arc_id: Optional[int] = Query(None, description="Filter by arc ID (1-8)"),
 ):
     results = EPISODES
     if q:
@@ -536,4 +550,4 @@ def serve_portal():
     index_file = STATIC_DIR / "index.html"
     if index_file.exists():
         return FileResponse(index_file)
-    return {"name": "Hunter × Hunter API", "version": "1.2.0", "docs": "/docs", "api": "/api/v1"}
+    return {"name": "Hunter × Hunter API", "version": APP_VERSION, "docs": "/docs", "api": "/api/v1"}

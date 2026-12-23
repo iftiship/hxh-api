@@ -144,7 +144,7 @@
     "nen_type_id": 1,
     "secondary_nen_type_id": null,
     "occupation": "12th Chairman of the Hunter Association",
-    "affiliation_ids": [1, 4],
+    "affiliation_ids": [1],
     "ability_ids": [14],
     "battle_ids": [8, 14],
     "first_arc_id": 1,

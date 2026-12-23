@@ -30,7 +30,22 @@ def test_health():
     assert r.status_code == 200
     body = r.json()
     assert body["status"] == "ok"
-    assert body["version"] == "1.2.0"
+    assert body["version"] == main.APP_VERSION
+    assert r.headers["cache-control"] == "no-store"
+
+    h = client.head("/health")
+    assert h.status_code == 200
+    assert h.headers["cache-control"] == "no-store"
+
+
+def test_cache_control_headers():
+    r = client.get("/api/v1/characters/1")
+    assert r.status_code == 200
+    assert r.headers["cache-control"] == "public, max-age=3600"
+
+    rr = client.get("/api/v1/characters/random")
+    assert rr.status_code == 200
+    assert rr.headers["cache-control"] == "no-store"
 
 
 def test_api_root_counts():
@@ -103,6 +118,29 @@ def test_all_datasets_match_pydantic_models():
         assert all(mid in main.CHAR_MAP for mid in aff.member_ids)
 
     assert nen_types and techs and cards and locs and arcs
+
+
+def test_bidirectional_foreign_keys():
+    for c in main.CHARACTERS:
+        cid = c["id"]
+        for aid in c["ability_ids"]:
+            assert cid in main.ABILITY_MAP[aid]["user_ids"], f"char {cid} -> ability {aid} missing reverse link"
+        for aff_id in c["affiliation_ids"]:
+            assert cid in main.AFF_MAP[aff_id]["member_ids"], f"char {cid} -> affiliation {aff_id} missing reverse link"
+        for bid in c["battle_ids"]:
+            assert cid in main.BATTLE_MAP[bid]["participant_ids"], f"char {cid} -> battle {bid} missing reverse link"
+
+    for a in main.NEN_ABILITIES:
+        for uid in a["user_ids"]:
+            assert a["id"] in main.CHAR_MAP[uid]["ability_ids"], f"ability {a['id']} -> char {uid} missing reverse link"
+
+    for aff in main.AFFILIATIONS:
+        for mid in aff["member_ids"]:
+            assert aff["id"] in main.CHAR_MAP[mid]["affiliation_ids"], f"affiliation {aff['id']} -> char {mid} missing reverse link"
+
+    for b in main.BATTLES:
+        for pid in b["participant_ids"]:
+            assert b["id"] in main.CHAR_MAP[pid]["battle_ids"], f"battle {b['id']} -> char {pid} missing reverse link"
 
 
 # ─── Characters & Sub-Resources ──────────────────────────────────────────────
