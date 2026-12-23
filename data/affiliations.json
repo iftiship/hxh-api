@@ -6,7 +6,7 @@
     "type": "Organization",
     "leader_id": 45,
     "base": "Global / Central City",
-    "member_ids": [1, 2, 3, 4, 5, 7, 10, 12, 13, 14, 17, 39, 40, 41, 42, 43, 44, 45],
+    "member_ids": [1, 2, 3, 4, 5, 7, 10, 12, 13, 14, 17, 39, 40, 41, 42, 43, 44, 45, 46, 48, 51, 55, 59],
     "description": "An elite global organization that licenses Hunters to explore uncharted territories, hunt criminals, discover rare treasures, and safeguard humanity."
   },
   {
@@ -26,7 +26,7 @@
     "type": "Assassination Family",
     "leader_id": 18,
     "base": "Kukuroo Mountain",
-    "member_ids": [2, 12, 18, 28, 29, 30, 31, 32],
+    "member_ids": [2, 12, 18, 28, 29, 30, 31, 32, 56, 57, 58],
     "description": "The world's deadliest family of assassins, known for silver-haired prodigies, extreme conditioning, and immunity to poisons and electricity."
   },
   {
@@ -36,7 +36,7 @@
     "type": "Executive Council",
     "leader_id": 45,
     "base": "Hunter Association Headquarters",
-    "member_ids": [3, 4, 13, 44, 45],
+    "member_ids": [3, 4, 13, 44, 45, 59],
     "description": "The twelve elite Hunters appointed by Chairman Netero to serve as counselors and acting executives of the Hunter Association."
   },
   {
@@ -46,7 +46,7 @@
     "type": "Invasive Species",
     "leader_id": 8,
     "base": "NGL / East Gorteau",
-    "member_ids": [8, 9, 33, 34, 36, 37, 38],
+    "member_ids": [8, 9, 33, 34, 36, 37, 38, 49, 50],
     "description": "A Category B quarantine-level threat that passes traits of consumed prey to its offspring, evolving human intelligence and overwhelming Nen."
   },
   {
@@ -56,7 +56,7 @@
     "type": "Mafia Family",
     "leader_id": 3,
     "base": "Yorknew City",
-    "member_ids": [3],
+    "member_ids": [3, 46, 47],
     "description": "A formerly mid-tier Mafia family propelled to prominence by Neon Nostrade's fortune-telling Nen ability, later headed by Kurapika."
   }
 ]

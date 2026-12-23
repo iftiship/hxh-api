@@ -29,10 +29,10 @@ uvicorn main:app --reload
 
 ## Resources
 
-- `/api/v1/characters` — 45 characters with numeric IDs (`1 = Gon`, `2 = Killua`, …), search (`?q=`), filters, plus `/{id}/full-profile`, `/{id}/abilities`, `/{id}/affiliations`, `/{id}/battles`, `/{id}/stats`, and `/random`
+- `/api/v1/characters` — 60 characters with numeric IDs (`1 = Gon`, `2 = Killua`, …), search (`?q=`), filters, plus `/{id}/full-profile`, `/{id}/abilities`, `/{id}/affiliations`, `/{id}/battles`, `/{id}/stats`, and `/random`
 - `/api/v1/nen-types` — 6 Nen types with exact hexagon affinity % and water divination tests
 - `/api/v1/nen-techniques` — 11 Basic & Advanced techniques
-- `/api/v1/nen-abilities` — 46 Hatsu abilities linked to users & Nen types
+- `/api/v1/nen-abilities` — 58 Hatsu abilities linked to users & Nen types
 - `/api/v1/greed-island-cards` — 20 iconic cards with numbers, ranks (`SS–F`), categories & effects
 - `/api/v1/affiliations` — 6 major factions (Phantom Troupe, Zoldycks, Hunter Association, Zodiacs, Chimera Ants, Nostrade Family)
 - `/api/v1/battles` — 15 iconic battles linked to arcs, locations & participants

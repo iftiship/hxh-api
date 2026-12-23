@@ -366,5 +366,101 @@
     "nen_type_ids": [1],
     "restriction": "Activates solely while playing Gungi; Komugi vowed to forfeit her life if she ever loses a game.",
     "description": "Unconsciously awakens Nen purely to push her strategic Gungi mastery beyond even King Meruem's genius."
+  },
+  {
+    "id": 47,
+    "name": "Dark Sonata / Peaceful Melody",
+    "user_ids": [46],
+    "nen_type_ids": [4],
+    "restriction": "Requires Melody to play her flute within earshot of the listener.",
+    "description": "Projects soothing emitted aura through flute music that calms anger, erases exhaustion, and temporarily disarms hostile intent."
+  },
+  {
+    "id": 48,
+    "name": "Lovely Ghostwriter",
+    "user_ids": [47],
+    "nen_type_ids": [6],
+    "restriction": "Requires the subject's full name, birthdate, blood type, and a photo or meeting; Neon cannot read her own prophecies.",
+    "description": "Guides Neon's hand unconsciously to write four- or five-quatrain poetic predictions covering the upcoming month."
+  },
+  {
+    "id": 49,
+    "name": "Hide and Seek",
+    "user_ids": [48],
+    "nen_type_ids": [4],
+    "restriction": "Requires marking physical portals beforehand and holding the Master Key to unlock all exits.",
+    "description": "Connects portals placed anywhere in the world to a secluded four-story pocket mansion for stealth transport and ambush."
+  },
+  {
+    "id": 50,
+    "name": "Scream",
+    "user_ids": [48],
+    "nen_type_ids": [4],
+    "restriction": "Requires Knov to frame the target between his hands before closing the portal.",
+    "description": "Opens a temporary spatial portal between Knov's palms and snaps it shut to cleanly sever anything inside."
+  },
+  {
+    "id": 51,
+    "name": "Missileman",
+    "user_ids": [49],
+    "nen_type_ids": [3],
+    "restriction": "Requires Welfin to issue a demand or question; targets must answer truthfully or risk triggering the centipedes.",
+    "description": "Conjures a shoulder-mounted missile launcher firing homing black centipedes that grow deeper inside targets who lie or defy orders."
+  },
+  {
+    "id": 52,
+    "name": "Queen Shot",
+    "user_ids": [50],
+    "nen_type_ids": [5],
+    "restriction": "Targets must be pierced by Zazan's scorpion tail stinger.",
+    "description": "Injects transformative aura into victims, warping them into grotesque soldiers utterly loyal to Zazan."
+  },
+  {
+    "id": 53,
+    "name": "Hanzo Skill 4: Art of the Doppelganger",
+    "user_ids": [51],
+    "nen_type_ids": [2, 3],
+    "restriction": "Hanzo's real body remains vulnerable while controlling the clone, and the clone vanishes if his body is disturbed.",
+    "description": "Manifests a stealthy clone capable of passing through solid walls for reconnaissance and remote operations."
+  },
+  {
+    "id": 54,
+    "name": "Rainbow",
+    "user_ids": [55],
+    "nen_type_ids": [4],
+    "restriction": "Fires from a conjured bow and relies on Pokkle's chosen arrow color for its effect.",
+    "description": "Creates seven color-coded emitted arrows with distinct tactical traits, such as his ultra-fast Red Arrow and paralyzing Orange Arrow."
+  },
+  {
+    "id": 55,
+    "name": "Coin Toss",
+    "user_ids": [56],
+    "nen_type_ids": [1],
+    "restriction": "Relies on physical coins enhanced with Shu and precise finger spin.",
+    "description": "Spins and fires ordinary coins with bullet-like force and lethal rotational velocity capable of tearing through stone."
+  },
+  {
+    "id": 56,
+    "name": "Rider's High",
+    "user_ids": [58],
+    "nen_type_ids": [3],
+    "restriction": "Cannot propel itself — requires a rider to continuously feed it aura as fuel.",
+    "description": "Transforms Tsubone's body into high-speed vehicles such as a motorcycle or jet plane powered by her passengers' aura."
+  },
+  {
+    "id": 57,
+    "name": "Cross Game",
+    "user_ids": [59],
+    "nen_type_ids": [5],
+    "restriction": "Target must be shown a card and violate the stated rule within Mizaistom's line of sight.",
+    "description": "Uses color-coded warning cards — Yellow immobilizes rulebreakers, while Red ejects them from the area."
+  },
+  {
+    "id": 58,
+    "name": "Parallel Future",
+    "user_ids": [60],
+    "nen_type_ids": [6],
+    "restriction": "Requires closing his eyes and activating Zetsu to trigger the ten-second vision.",
+    "description": "Projects a ten-second glimpse of the future while letting Tserriednich move freely along a separate timeline unseen by others."
   }
 ]

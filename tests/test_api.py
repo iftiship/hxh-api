@@ -39,10 +39,10 @@ def test_api_root_counts():
     body = r.json()
     assert body["auth_required"] is False
     counts = body["counts"]
-    assert counts["characters"] == 45
+    assert counts["characters"] == 60
     assert counts["nen_types"] == 6
     assert counts["nen_techniques"] == 11
-    assert counts["nen_abilities"] == 46
+    assert counts["nen_abilities"] == 58
     assert counts["greed_island_cards"] == 20
     assert counts["affiliations"] == 6
     assert counts["battles"] == 15
@@ -73,7 +73,7 @@ def test_all_datasets_match_pydantic_models():
     arcs = [Arc(**a) for a in main.ARCS]
     episodes = [Episode(**e) for e in main.EPISODES]
 
-    assert len({c.id for c in chars}) == 45
+    assert len({c.id for c in chars}) == 60
     assert len({e.episode_number for e in episodes}) == 148
     assert [e.episode_number for e in episodes] == list(range(1, 149))
     assert all(e.title.strip() for e in episodes)
@@ -115,8 +115,8 @@ def test_characters_pagination_envelope():
     assert body["meta"] == {
         "current_page": 1,
         "per_page": 9,
-        "total": 45,
-        "last_page": 5,
+        "total": 60,
+        "last_page": 7,
         "from_item": 1,
         "to_item": 9,
     }
@@ -167,7 +167,7 @@ def test_character_subresources_and_filters():
     assert stats["has_secondary_nen_type"] is True
 
     zoldycks = client.get("/api/v1/characters/search?q=zoldyck").json()
-    assert len(zoldycks) == 8
+    assert len(zoldycks) == 11
     assert all(c["nen_type_id"] == 2 or c["secondary_nen_type_id"] == 2 for c in client.get("/api/v1/characters/filter/nen-type/2").json())
     assert all("deceased" in c["status"].lower() for c in client.get("/api/v1/characters/filter/status/deceased").json())
     assert len(client.get("/api/v1/characters/filter/affiliation/2").json()) == 15
@@ -189,6 +189,8 @@ def test_world_and_cards_endpoints():
     assert client.get("/api/v1/greed-island-cards/4").json()["card_number"] == "017"
     assert client.get("/api/v1/greed-island-cards?rank=SS").json()["meta"]["total"] >= 4
     assert client.get("/api/v1/affiliations/2").json()["name"] == "Phantom Troupe"
+    assert len(client.get("/api/v1/affiliations/6").json()["member_ids"]) == 3
+    assert client.get("/api/v1/battles/7").json()["participant_ids"] == [11, 50]
     assert client.get("/api/v1/battles/8").json()["name"] == "Isaac Netero vs Meruem"
     assert client.get("/api/v1/battles?arc_id=6").json()["meta"]["total"] >= 5
     assert client.get("/api/v1/locations/6").json()["name"] == "Greed Island"
