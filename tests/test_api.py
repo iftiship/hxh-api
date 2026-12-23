@@ -124,6 +124,25 @@ def test_characters_pagination_envelope():
     assert body["links"]["next"] is not None
 
 
+def test_pagination_links_preserve_filters():
+    r = client.get("/api/v1/episodes?arc_id=6&q=the&page=1&per_page=10")
+    assert r.status_code == 200
+    body = r.json()
+    next_link = body["links"]["next"]
+    assert next_link is not None
+    assert "arc_id=6" in next_link
+    assert "q=the" in next_link
+    assert "page=2" in next_link
+    assert "per_page=10" in next_link
+
+    r2 = client.get(next_link)
+    assert r2.status_code == 200
+    body2 = r2.json()
+    assert body2["meta"]["current_page"] == 2
+    assert body2["meta"]["total"] == body["meta"]["total"]
+    assert all(ep["arc_id"] == 6 for ep in body2["data"])
+
+
 def test_character_by_id_and_full_profile():
     r = client.get("/api/v1/characters/2")
     assert r.status_code == 200

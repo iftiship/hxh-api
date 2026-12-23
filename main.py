@@ -66,10 +66,8 @@ def paginate(items: list[dict], page: int, per_page: int, request: Request) -> d
     end = start + per_page
     sliced = items[start:end]
 
-    base_url = str(request.url).split("?")[0]
-
     def link_for(p: int) -> str:
-        return f"{base_url}?page={p}&per_page={per_page}"
+        return str(request.url.include_query_params(page=p, per_page=per_page))
 
     return {
         "data": sliced,
